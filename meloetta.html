@@ -23,8 +23,207 @@
   </header>
   <main class="shell">
     <h1>Meloetta</h1>
-    <p class="page-intro">O guia original já está disponível. O turno a turno será adicionado aqui.</p>
-    <a class="guide-link" href="https://drive.google.com/file/d/1Z0EYmFpaU-v12VNT249Fe1uW5NG8uin2/view?pli=1" target="_blank" rel="noopener">Abrir guia original de Meloetta</a>
+    <nav class="raid-jump" aria-label="Seções do guia de Meloetta">
+      <a href="#turnos">Turno a turno</a>
+      <a href="#jogadores">Por jogador</a>
+      <a href="#velocidade">Velocidade</a>
+      <a href="#dano">Estimativas de dano</a>
+    </nav>
+
+    <section aria-labelledby="turnos">
+      <h2 id="turnos">Turno a turno</h2>
+      <table class="turn-table meloetta-turns" aria-labelledby="turnos">
+        <thead>
+          <tr><th scope="col">Turno</th><th scope="col">P1</th><th scope="col">P2</th><th scope="col">P3</th><th scope="col">P4</th><th scope="col">PS</th></tr>
+        </thead>
+        <tbody>
+          <tr aria-describedby="turno-1-nota">
+            <th scope="row">1</th>
+            <td><strong>Raichu</strong><br>Lucky Chant</td>
+            <td><strong>Mr. Mime</strong><br>Trick em Chimecho</td>
+            <td><strong>Krookodile</strong><br>Fling</td>
+            <td><strong>Jirachi</strong><br>Gravity</td>
+            <td>96,4%</td>
+          </tr>
+          <tr class="turn-note"><td colspan="6" id="turno-1-nota">Reinicie se Meloetta priorizar Jirachi em vez de Raichu.</td></tr>
+          <tr aria-describedby="turno-2-nota">
+            <th scope="row">2</th>
+            <td><strong>Heracross</strong><br>Megahorn</td>
+            <td><strong>Krookodile</strong><br>Assurance</td>
+            <td><strong>Scolipede</strong><br>Megahorn</td>
+            <td><strong>Jirachi</strong><br>Safeguard</td>
+            <td>84,4%</td>
+          </tr>
+          <tr class="turn-note"><td colspan="6" id="turno-2-nota">Reinicie se Chimecho confundir Krookodile e ele acertar a si mesmo.</td></tr>
+          <tr aria-describedby="turno-3-nota">
+            <th scope="row">3</th>
+            <td><strong>Suicune</strong><br>Snarl</td>
+            <td><strong>Arcanine</strong><br>Snarl</td>
+            <td><strong>Volcarona</strong><br>Bug Buzz</td>
+            <td><strong>Jirachi</strong><br>Metal Sound</td>
+            <td>76,2%</td>
+          </tr>
+          <tr class="turn-note"><td colspan="6" id="turno-3-nota">Reinicie se Meloetta não nocautear Jirachi com dois Charge Beam.</td></tr>
+          <tr aria-describedby="turno-4-nota">
+            <th scope="row">4</th>
+            <td><strong>Suicune</strong><br>Quash</td>
+            <td><strong>Escavalier</strong><br>Megahorn</td>
+            <td><strong>Volcarona</strong><br>Bug Buzz</td>
+            <td><strong>Honchkrow</strong><br>Assurance</td>
+            <td>65,5%</td>
+          </tr>
+          <tr class="turn-note"><td colspan="6" id="turno-4-nota">Reinicie se Escavalier for nocauteado.</td></tr>
+          <tr aria-describedby="turno-5-nota">
+            <th scope="row">5</th>
+            <td><strong>Crawdaunt</strong><br>Fling</td>
+            <td><strong>Escavalier</strong><br>Bug Bite</td>
+            <td><strong>Crawdaunt</strong><br>Fling</td>
+            <td><strong>Escavalier</strong><br>Megahorn</td>
+            <td>49,9%</td>
+          </tr>
+          <tr class="turn-note"><td colspan="6" id="turno-5-nota">Reinicie se Meloetta não mudar de forma com pelo menos +4 em Ataque Especial.</td></tr>
+          <tr aria-describedby="turno-6-nota">
+            <th scope="row">6</th>
+            <td><strong>Slowbro</strong><br>Psych Up em Meloetta</td>
+            <td><strong>Dusclops</strong><br>Fling em Meloetta</td>
+            <td><strong>Reuniclus</strong><br>Reflect</td>
+            <td><strong>Musharna</strong><br>Lucky Chant</td>
+            <td>44,5%</td>
+          </tr>
+          <tr class="turn-note"><td colspan="6" id="turno-6-nota">Reinicie se Meloetta nocautear Reuniclus.</td></tr>
+          <tr aria-describedby="turno-7-nota">
+            <th scope="row">7</th>
+            <td><strong>Slowbro</strong><br>Psychic</td>
+            <td><strong>Slowbro</strong><br>Psych Up em Meloetta</td>
+            <td><strong>Reuniclus</strong><br>Safeguard</td>
+            <td><strong>Musharna</strong><br>Gravity</td>
+            <td>38,8%</td>
+          </tr>
+          <tr class="turn-note"><td colspan="6" id="turno-7-nota">O Slowbro de P2 precisa ser mais lento que o de P1.</td></tr>
+          <tr aria-describedby="turno-8-nota">
+            <th scope="row">8</th>
+            <td><strong>Slowbro</strong><br>Psychic</td>
+            <td><strong>Slowbro</strong><br>Focus Blast</td>
+            <td><strong>Slowbro</strong><br>Trick Room</td>
+            <td><strong>Reuniclus</strong><br>Charm</td>
+            <td>26,2%</td>
+          </tr>
+          <tr class="turn-note"><td colspan="6" id="turno-8-nota">Reuniclus precisa ser mais lento que os Slowbro de P1 e P2.</td></tr>
+          <tr aria-describedby="turno-9-nota">
+            <th scope="row">9</th>
+            <td><strong>Slowbro</strong><br>Iron Defense</td>
+            <td><strong>Slowbro</strong><br>Focus Blast</td>
+            <td><strong>Slowbro</strong><br>Psych Up no P2</td>
+            <td><strong>Slowbro</strong><br>Psych Up no P3</td>
+            <td>22,2%</td>
+          </tr>
+          <tr class="turn-note"><td colspan="6" id="turno-9-nota">Meloetta deve priorizar o Slowbro de P4.</td></tr>
+          <tr aria-describedby="turno-10-nota">
+            <th scope="row">10</th>
+            <td><strong>Slowbro</strong><br>Slack Off</td>
+            <td><strong>Slowbro</strong><br>Psych Up em qualquer alvo</td>
+            <td><strong>Slowbro</strong><br>Psychic</td>
+            <td><strong>Slowbro</strong><br>Focus Blast</td>
+            <td>11,9%</td>
+          </tr>
+          <tr class="turn-note"><td colspan="6" id="turno-10-nota">Meloetta fica enfurecida contra P1 neste turno, deixando P4 livre.</td></tr>
+          <tr>
+            <th scope="row">11</th>
+            <td><strong>Conkeldurr</strong><br>Close Combat</td>
+            <td><strong>Slowbro</strong><br>Psychic</td>
+            <td><strong>Slowbro</strong><br>Focus Blast</td>
+            <td><strong>Slowbro</strong><br>Psychic</td>
+            <td>—</td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="table-note">Os percentuais são os PS de Meloetta ao final de cada turno. O traço indica PS sem estimativa.</p>
+      <p class="table-note">No turno 3, Snarl para o Arcanine de P2 foi inferido a partir da ficha do Entei substituto.</p>
+    </section>
+
+    <section aria-labelledby="jogadores">
+      <h2 id="jogadores">Informações importantes por jogador</h2>
+      <nav class="raid-jump" aria-label="Instruções por jogador">
+        <a href="#p1">P1</a>
+        <a href="#p2">P2</a>
+        <a href="#p3">P3</a>
+        <a href="#p4">P4</a>
+      </nav>
+      <div class="player-notes">
+        <article aria-labelledby="p1">
+          <h3 id="p1">P1</h3>
+          <ul>
+            <li><strong>Raichu:</strong> ensine Lucky Chant como egg move.</li>
+            <li><strong>Suicune:</strong> use exatamente 20 de Def. Esp.</li>
+            <li><strong>Slowbro:</strong> use Def. Esp. entre 20 e 25. A Velocidade precisa ser maior que a do Slowbro de P2. O valor exato de 5 é opcional.</li>
+            <li><strong>Oblivious no Slowbro:</strong> atrai a IA de Chimecho, que o considera um alvo mais fácil de confundir. Safeguard bloqueia a confusão e mantém o foco de Chimecho nele.</li>
+          </ul>
+        </article>
+        <article aria-labelledby="p2">
+          <h3 id="p2">P2</h3>
+          <ul>
+            <li><strong>Slowbro:</strong> deve ser o mais lento dos quatro e ter Def. Esp. de pelo menos 29.</li>
+            <li><strong>Dusclops:</strong> use uma natureza que deixe a Defesa neutra ou a reduza.</li>
+            <li><strong>Mr. Mime:</strong> os EVs de PS provavelmente são opcionais. Kadabra, Gothitelle, Alakazam e Gardevoir são alternativas sugeridas.</li>
+            <li><strong>Alternativa ao Arcanine:</strong> Entei nível 100, Rowap Berry, Pressure, natureza neutra ou Mild e o golpe Snarl. IVs <code>31 / x / x / x / 15 / 31</code> e EVs <code>x / x / x / x / x / 176</code>, na ordem da ficha.</li>
+          </ul>
+        </article>
+        <article aria-labelledby="p3">
+          <h3 id="p3">P3</h3>
+          <ul>
+            <li><strong>Scolipede:</strong> os IVs indicados como 25 podem ser 20 ou mais.</li>
+            <li><strong>Slowbro:</strong> mantenha a Def. Esp. entre 20 e 25 para atrair Exploud. A Velocidade deve ficar acima da do Slowbro de P2 e abaixo da do Slowbro de P4.</li>
+          </ul>
+        </article>
+        <article aria-labelledby="p4">
+          <h3 id="p4">P4</h3>
+          <ul>
+            <li><strong>Reuniclus:</strong> precisa de 0 IV de Velocidade e deve ser mais lento que todos os Slowbro. A natureza Relaxed é recomendada.</li>
+            <li><strong>Musharna e Slowbro:</strong> a Velocidade de Musharna pode passar de 0 e a de Slowbro pode ser diferente de 20.</li>
+            <li><strong>Slowbro:</strong> use 31 IVs de Def. Esp. para evitar que Exploud o ataque e 242 EVs de PS para Meloetta priorizá-lo.</li>
+            <li><strong>Jirachi:</strong> use somente 120 EVs de Def. Esp. EVs extras alteram a estratégia.</li>
+          </ul>
+        </article>
+      </div>
+      <p class="table-note">Nas fichas, <code>x</code> indica um valor livre.</p>
+    </section>
+
+    <section aria-labelledby="velocidade">
+      <h2 id="velocidade">Ordem de Velocidade</h2>
+      <p>Valores de Speed por jogador, já considerando o efeito de Iron Ball quando aplicável.</p>
+      <table class="reference-table" aria-labelledby="velocidade">
+        <thead>
+          <tr><th scope="col">Jogador</th><th scope="col">Pokémon</th><th scope="col">Speed</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">P1</th><td>Crawdaunt</td><td>51</td></tr>
+          <tr><th scope="row">P2</th><td>Escavalier</td><td>52</td></tr>
+          <tr><th scope="row">P3</th><td>Crawdaunt</td><td>53</td></tr>
+          <tr><th scope="row">P4</th><td>Escavalier</td><td>89+</td></tr>
+        </tbody>
+      </table>
+      <p class="table-note">O Escavalier de P4 precisa ultrapassar Meloetta. Para P2 e P4, foi usado Escavalier, como nas imagens e no turno 5. Os rótulos da referência de Speed dizem Crawdaunt nessas duas posições.</p>
+    </section>
+
+    <section aria-labelledby="dano">
+      <h2 id="dano">Estimativas de dano dos Slowbro</h2>
+      <p>Se Meloetta mudar de forma com +4 e os Slowbro tiverem menos de 25 IVs de Ataque Especial, use as faixas do guia para decidir se vale seguir com a tentativa.</p>
+      <table class="reference-table" aria-labelledby="dano">
+        <thead>
+          <tr><th scope="col">Bônus</th><th scope="col">IV de At. Esp.</th><th scope="col">Brine</th><th scope="col">Psychic</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">+4</th><td>31</td><td>3–3,5%</td><td>4–4,9%</td></tr>
+          <tr><th scope="row">+3</th><td>31</td><td>2,4–2,9%</td><td>3,5–4,2%</td></tr>
+          <tr><th scope="row">+4</th><td>15</td><td>2,7–3,3%</td><td>3,9–4,6%</td></tr>
+          <tr><th scope="row">+3</th><td>15</td><td>2,4–2,8%</td><td>3,2–3,9%</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section aria-label="Guia original">
+      <a class="guide-link" href="https://drive.google.com/file/d/1Z0EYmFpaU-v12VNT249Fe1uW5NG8uin2/view?pli=1" target="_blank" rel="noopener">Abrir guia original de Meloetta</a>
+    </section>
   </main>
 </body>
 </html>

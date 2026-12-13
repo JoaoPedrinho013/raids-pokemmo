@@ -76,6 +76,16 @@ tbody tr:last-child > * { border-bottom: 0; }
 .turn-table tbody th { color: var(--accent); font-variant-numeric: tabular-nums; }
 .reset-note + .turn-table { margin-top: 12px; }
 .table-note { font-size: .875rem; }
+.meloetta-turns th:last-child { width: 4.5rem; }
+.meloetta-turns td:last-child { font-variant-numeric: tabular-nums; }
+.meloetta-turns tr.turn-note td {
+  padding: 8px 12px;
+  text-align: left;
+  background: var(--raised);
+  color: var(--accent);
+  font-size: .85rem;
+}
+.reference-table { margin-top: 12px; }
 
 .assignments { margin-top: 16px; }
 .assignments th:first-child { width: 28%; }
@@ -99,6 +109,21 @@ tbody tr:last-child > * { border-bottom: 0; }
 
 .raid-jump { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-top: 12px; }
 .raid-jump a, .guide-link { display: inline-flex; align-items: center; min-height: 44px; }
+.player-notes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+.player-notes article {
+  padding: 14px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+}
+.player-notes h3 { margin: 0; color: var(--accent); }
+.player-notes ul { margin: 8px 0 0; padding-left: 1.2rem; }
+.player-notes li + li { margin-top: 8px; }
 .reset-note {
   margin-top: 16px;
   padding: 12px 14px;
@@ -181,6 +206,7 @@ tbody tr:last-child > * { border-bottom: 0; }
   .site-nav a { padding-inline: 7px; }
   th, td { padding: 9px 3px; font-size: .8rem; }
   .turn-table th:first-child { width: 2.6rem; }
+  .meloetta-turns th:last-child { width: 3rem; }
   .assignments th:first-child { width: 26%; }
   .assignments tbody a { padding-inline: 5px 2px; }
   .tag { padding-inline: 3px; }
