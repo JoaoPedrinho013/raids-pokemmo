@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Times das Raids</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: #12141a; color: #e8eaf0; padding: 24px 12px; }
+  main { max-width: 640px; margin: 0 auto; }
+  h1 { font-size: 1.5rem; margin-bottom: 6px; }
+  p { color: #9aa0ad; font-size: .9rem; margin-bottom: 18px; }
+  .legenda { display: flex; gap: 10px; margin-bottom: 14px; }
+  table { width: 100%; border-collapse: collapse; background: #1b1e27; border-radius: 10px; overflow: hidden; table-layout: fixed; }
+  th, td { padding: 12px 4px; text-align: center; border-bottom: 1px solid #2a2e3a; font-size: .85rem; }
+  thead th { background: #242835; }
+  tbody th { text-align: left; padding: 0; }
+  tbody th a { display: flex; align-items: center; min-height: 44px; padding: 8px 4px 8px 10px; overflow-wrap: anywhere; }
+  th:first-child { width: 28%; }
+  tbody tr:last-child > * { border-bottom: 0; }
+  a { color: #ffd45a; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+  a:hover { color: #fff0bd; }
+  .tag { display: inline-block; max-width: 100%; padding: 4px 6px; border-radius: 6px; font-weight: 600; font-size: .8rem; overflow-wrap: anywhere; }
+  .azien { background: #1f4a7a; color: #cfe6ff; }
+  .matheus { background: #6b2f4f; color: #ffd9ea; }
+  @media (max-width: 430px) {
+    body { padding-inline: 8px; }
+    th, td { padding-inline: 2px; }
+    th:first-child { width: 26%; }
+    tbody th a { padding-inline: 5px 2px; }
+    td .tag { padding-inline: 3px; }
+  }
+  @media (max-width: 340px) {
+    td .tag { font-size: .75rem; padding-inline: 2px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Times das Raids</h1>
+  <p>Toque no nome do Pokémon para abrir o guia.</p>
+  <div class="legenda">
+    <span class="tag azien">Azien</span>
+    <span class="tag matheus">Matheus</span>
+  </div>
+  <table>
+    <thead>
+      <tr><th scope="col">Raid</th><th scope="col">P1</th><th scope="col">P2</th><th scope="col">P3</th><th scope="col">P4</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row"><a href="https://docs.google.com/document/u/0/d/1dVKjIl5pzr0uo0stVEatsLL5Gesbd2mfgLy_W446D1A/mobilebasic?pli=1" target="_blank" rel="noopener">Terrakion</a></th>
+        <td><span class="tag azien">Azien</span></td>
+        <td><span class="tag azien">Azien</span></td>
+        <td><span class="tag matheus">Matheus</span></td>
+        <td><span class="tag matheus">Matheus</span></td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="https://docs.google.com/document/d/1mSEyNFDYefii9D0Ep3HuqbGqdvt5dGB-JngnOiDyGsw/edit?tab=t.0" target="_blank" rel="noopener">Virizion</a></th>
+        <td><span class="tag azien">Azien</span></td>
+        <td><span class="tag matheus">Matheus</span></td>
+        <td><span class="tag matheus">Matheus</span></td>
+        <td><span class="tag azien">Azien</span></td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="https://forums.pokemmo.com/index.php?/topic/196360-cobalion-raid-guide/" target="_blank" rel="noopener">Cobalion</a></th>
+        <td><span class="tag matheus">Matheus</span></td>
+        <td><span class="tag matheus">Matheus</span></td>
+        <td><span class="tag azien">Azien</span></td>
+        <td><span class="tag azien">Azien</span></td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="https://forums.pokemmo.com/index.php?/topic/193398-cresselia-raid-guide/" target="_blank" rel="noopener">Cresselia</a></th>
+        <td><span class="tag matheus">Matheus</span></td>
+        <td><span class="tag azien">Azien</span></td>
+        <td><span class="tag matheus">Matheus</span></td>
+        <td><span class="tag azien">Azien</span></td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="https://drive.google.com/file/d/1Z0EYmFpaU-v12VNT249Fe1uW5NG8uin2/view?pli=1" target="_blank" rel="noopener">Meloetta</a></th>
+        <td><span class="tag azien">Azien</span></td>
+        <td><span class="tag azien">Azien</span></td>
+        <td><span class="tag matheus">Matheus</span></td>
+        <td><span class="tag matheus">Matheus</span></td>
+      </tr>
+      <tr>
+        <th scope="row"><a href="https://docs.google.com/document/d/1z8eTFinqHDXo8YH9JuIFtv0m2m7zb3x0ZfqPZTrbyIE/edit?tab=t.0#heading=h.w330xs3dzrop" target="_blank" rel="noopener">Heatran</a></th>
+        <td><span class="tag matheus">Matheus</span></td>
+        <td><span class="tag matheus">Matheus</span></td>
+        <td><span class="tag azien">Azien</span></td>
+        <td><span class="tag azien">Azien</span></td>
+      </tr>
+    </tbody>
+  </table>
+</main>
+</body>
+</html>
