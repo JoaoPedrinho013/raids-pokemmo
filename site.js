@@ -53,7 +53,7 @@ let theme = storedTheme();
 function applyTheme() {
   const resolved = theme === "system" ? (lightPreference.matches ? "light" : "dark") : theme;
   root.dataset.theme = resolved;
-  document.querySelector('meta[name="theme-color"]').content = resolved === "light" ? "#fcfff9" : "#151e19";
+  document.querySelector('meta[name="theme-color"]').content = resolved === "light" ? "#fbfdff" : "#101722";
   const button = document.getElementById("theme-toggle");
   if (button) {
     const action = themeLabels[language][resolved === "light" ? 1 : 0];
