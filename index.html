@@ -2,16 +2,18 @@
 <html lang="pt-BR">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Divisão de times · Raids PokeMMO</title>
-  <link rel="stylesheet" href="styles.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#151e19">
+  <title>Raids PokeMMO · Início</title>
+  <script src="site.js"></script>
+  <link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
   <header class="site-header">
     <div class="shell header-inner">
-      <a class="brand" href="index.html">Raids PokeMMO</a>
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Raids PokeMMO</a>
       <nav class="site-nav" aria-label="Navegação principal">
-        <a href="index.html" aria-current="page">Divisão de times</a>
+        <a href="index.html" aria-current="page">Início</a>
         <a href="terrakion.html">Terrakion</a>
         <a href="virizion.html">Virizion</a>
         <a href="cobalion.html">Cobalion</a>
@@ -19,24 +21,52 @@
         <a href="meloetta.html">Meloetta</a>
         <a href="heatran.html">Heatran</a>
       </nav>
+      <label class="theme-control" for="theme">Tema
+        <select id="theme"><option value="system">Sistema</option><option value="light">Claro</option><option value="dark">Escuro</option></select>
+      </label>
     </div>
   </header>
   <main class="shell">
-    <h1 id="divisao">Divisão de times</h1>
-    <p class="page-intro">Selecione uma raid para abrir o guia.</p>
-    <table class="assignments" aria-labelledby="divisao">
-      <thead>
-        <tr><th scope="col">Raid</th><th scope="col">P1</th><th scope="col">P2</th><th scope="col">P3</th><th scope="col">P4</th></tr>
-      </thead>
-      <tbody>
-        <tr><th scope="row"><a href="terrakion.html">Terrakion</a></th><td><span class="tag azien">Azien</span></td><td><span class="tag azien">Azien</span></td><td><span class="tag matheus">Matheus</span></td><td><span class="tag matheus">Matheus</span></td></tr>
-        <tr><th scope="row"><a href="virizion.html">Virizion</a></th><td><span class="tag matheus">Matheus</span></td><td><span class="tag azien">Azien</span></td><td><span class="tag matheus">Matheus</span></td><td><span class="tag azien">Azien</span></td></tr>
-        <tr><th scope="row"><a href="cobalion.html">Cobalion</a></th><td><span class="tag matheus">Matheus</span></td><td><span class="tag matheus">Matheus</span></td><td><span class="tag azien">Azien</span></td><td><span class="tag azien">Azien</span></td></tr>
-        <tr><th scope="row"><a href="cresselia.html">Cresselia</a></th><td><span class="tag matheus">Matheus</span></td><td><span class="tag azien">Azien</span></td><td><span class="tag matheus">Matheus</span></td><td><span class="tag azien">Azien</span></td></tr>
-        <tr><th scope="row"><a href="meloetta.html">Meloetta</a></th><td><span class="tag azien">Azien</span></td><td><span class="tag azien">Azien</span></td><td><span class="tag matheus">Matheus</span></td><td><span class="tag matheus">Matheus</span></td></tr>
-        <tr><th scope="row"><a href="heatran.html">Heatran</a></th><td><span class="tag matheus">Matheus</span></td><td><span class="tag matheus">Matheus</span></td><td><span class="tag azien">Azien</span></td><td><span class="tag azien">Azien</span></td></tr>
-      </tbody>
-    </table>
+    <div class="home-hero">
+      <div>
+        <h1>Raids PokeMMO</h1>
+        <p>Escolha uma raid para consultar a estratégia turno a turno, os avisos de reinício e as fichas de P1 a P4. As fichas reúnem golpes, itens, habilidades, naturezas, IVs e EVs.</p>
+        <a href="#raids">Ver guias das raids ↓</a>
+      </div>
+      <img src="assets/pokemon/meloetta-aria.png" alt="" width="475" height="475" fetchpriority="high" decoding="async">
+    </div>
+    <section aria-labelledby="raids">
+      <h2 id="raids">Escolha uma raid</h2>
+      <div class="raid-catalog">
+        <a class="raid-preview" href="terrakion.html"><img src="assets/pokemon/terrakion.png" alt="" width="475" height="475" loading="lazy" decoding="async"><span>Terrakion</span><span aria-hidden="true">›</span></a>
+        <a class="raid-preview" href="virizion.html"><img src="assets/pokemon/virizion.png" alt="" width="475" height="475" loading="lazy" decoding="async"><span>Virizion</span><span aria-hidden="true">›</span></a>
+        <a class="raid-preview" href="cobalion.html"><img src="assets/pokemon/cobalion.png" alt="" width="475" height="475" loading="lazy" decoding="async"><span>Cobalion</span><span aria-hidden="true">›</span></a>
+        <a class="raid-preview" href="cresselia.html"><img src="assets/pokemon/cresselia.png" alt="" width="475" height="475" loading="lazy" decoding="async"><span>Cresselia</span><span aria-hidden="true">›</span></a>
+        <a class="raid-preview" href="meloetta.html"><img src="assets/pokemon/meloetta-aria.png" alt="" width="475" height="475" loading="lazy" decoding="async"><span>Meloetta</span><span aria-hidden="true">›</span></a>
+        <a class="raid-preview" href="heatran.html"><img src="assets/pokemon/heatran.png" alt="" width="475" height="475" loading="lazy" decoding="async"><span>Heatran</span><span aria-hidden="true">›</span></a>
+      </div>
+    </section>
   </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a href="divisao.html">Divisão de times</a>
+      <a href="https://github.com/PokeAPI/sprites" target="_blank" rel="noopener">Imagens da PokéAPI</a>
+    </div>
+  </footer>
+  <nav class="app-nav" aria-label="Navegação rápida">
+    <a href="index.html" aria-current="page"><span class="app-nav-icon" aria-hidden="true">⌂</span>Início</a>
+    <a href="index.html#raids" data-raid-menu aria-controls="raid-sheet" aria-haspopup="dialog"><span class="app-nav-icon" aria-hidden="true">▦</span>Raids</a>
+  </nav>
+  <dialog id="raid-sheet" class="raid-sheet" aria-labelledby="raid-sheet-title">
+    <div class="sheet-heading"><h2 id="raid-sheet-title">Escolher raid</h2><form method="dialog"><button aria-label="Fechar lista de raids" autofocus>×</button></form></div>
+    <nav class="sheet-links" aria-label="Guias de raids">
+        <a href="terrakion.html">Terrakion</a>
+        <a href="virizion.html">Virizion</a>
+        <a href="cobalion.html">Cobalion</a>
+        <a href="cresselia.html">Cresselia</a>
+        <a href="meloetta.html">Meloetta</a>
+        <a href="heatran.html">Heatran</a>
+    </nav>
+  </dialog>
 </body>
 </html>
