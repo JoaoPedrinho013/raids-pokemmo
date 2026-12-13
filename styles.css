@@ -76,9 +76,9 @@ tbody tr:last-child > * { border-bottom: 0; }
 .turn-table tbody th { color: var(--accent); font-variant-numeric: tabular-nums; }
 .reset-note + .turn-table { margin-top: 12px; }
 .table-note { font-size: .875rem; }
-.meloetta-turns th:last-child { width: 4.5rem; }
-.meloetta-turns td:last-child { font-variant-numeric: tabular-nums; }
-.meloetta-turns tr.turn-note td {
+.turn-table-with-hp th:last-child { width: 4.5rem; }
+.turn-table-with-hp td:last-child { font-variant-numeric: tabular-nums; }
+.turn-table tr.turn-note td {
   padding: 8px 12px;
   text-align: left;
   background: var(--raised);
@@ -206,7 +206,7 @@ tbody tr:last-child > * { border-bottom: 0; }
   .site-nav a { padding-inline: 7px; }
   th, td { padding: 9px 3px; font-size: .8rem; }
   .turn-table th:first-child { width: 2.6rem; }
-  .meloetta-turns th:last-child { width: 3rem; }
+  .turn-table-with-hp th:last-child { width: 3rem; }
   .assignments th:first-child { width: 26%; }
   .assignments tbody a { padding-inline: 5px 2px; }
   .tag { padding-inline: 3px; }
