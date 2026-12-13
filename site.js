@@ -18,16 +18,23 @@ function applyTheme() {
   const resolved = theme === "system" ? (lightPreference.matches ? "light" : "dark") : theme;
   root.dataset.theme = resolved;
   document.querySelector('meta[name="theme-color"]').content = resolved === "light" ? "#fcfff9" : "#151e19";
+  const button = document.getElementById("theme-toggle");
+  if (button) {
+    const action = resolved === "light" ? "Ativar tema escuro" : "Ativar tema claro";
+    button.setAttribute("aria-label", action);
+    button.title = action;
+    button.firstElementChild.textContent = resolved === "light" ? "☾" : "☀";
+  }
 }
 
 applyTheme();
 lightPreference.addEventListener("change", applyTheme);
 
 document.addEventListener("DOMContentLoaded", () => {
-  const themeSelect = document.getElementById("theme");
-  themeSelect.value = theme;
-  themeSelect.addEventListener("change", () => {
-    theme = themeSelect.value;
+  const themeButton = document.getElementById("theme-toggle");
+  applyTheme();
+  themeButton.addEventListener("click", () => {
+    theme = root.dataset.theme === "light" ? "dark" : "light";
     applyTheme();
     try {
       localStorage.setItem(themeKey, theme);
@@ -36,9 +43,8 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   });
   window.addEventListener("storage", ({ key }) => {
-    if (key !== themeKey) return;
+    if (key !== themeKey && key !== null) return;
     theme = storedTheme();
-    themeSelect.value = theme;
     applyTheme();
   });
 
