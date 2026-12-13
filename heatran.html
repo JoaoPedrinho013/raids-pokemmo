@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Heatran · Raids PokeMMO</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="map-dialog.js" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -80,7 +81,7 @@
       <p>Se estiver sem as ocarinas, leve Surf no Pelipper e Rock Climb no Garchomp. Distribua Strength e Rock Smash entre Hydreigon, Gallade e Garchomp.</p>
       <p>Para voltar, use Dig com Garchomp para sair da caverna e Fly com Pelipper para ir ao Centro Pokémon. Outra opção é sair do jogo e cancelar a sessão para retornar ao Centro Pokémon.</p>
       <figure class="route-map">
-        <a href="assets/heatran-caminho.png" aria-label="Ampliar o mapa do caminho até a sala do Heatran">
+        <a href="assets/heatran-caminho.png" data-map-dialog aria-haspopup="dialog" aria-controls="map-dialog" aria-label="Ampliar o mapa do caminho até a sala do Heatran">
           <img src="assets/heatran-caminho.png" alt="Mapa de Stark Mountain com o caminho marcado em vermelho do ponto A até a sala do Heatran." width="671" height="480" loading="lazy">
         </a>
         <figcaption>Toque no mapa para ampliar.</figcaption>
@@ -91,5 +92,12 @@
       <a class="guide-link" href="https://docs.google.com/document/d/1z8eTFinqHDXo8YH9JuIFtv0m2m7zb3x0ZfqPZTrbyIE/edit?tab=t.0#heading=h.w330xs3dzrop" target="_blank" rel="noopener">Abrir guia original de Heatran</a>
     </section>
   </main>
+  <dialog id="map-dialog" class="map-dialog" aria-labelledby="map-title">
+    <div class="map-dialog-bar">
+      <h2 id="map-title">Caminho até Heatran</h2>
+      <form method="dialog"><button type="submit" aria-label="Fechar mapa" autofocus>×</button></form>
+    </div>
+    <img src="assets/heatran-caminho.png" alt="Mapa de Stark Mountain com o caminho marcado em vermelho do ponto A até a sala do Heatran." width="671" height="480" loading="lazy">
+  </dialog>
 </body>
 </html>

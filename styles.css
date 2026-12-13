@@ -74,6 +74,7 @@ tbody tr:last-child > * { border-bottom: 0; }
 .turn-table tbody tr:nth-child(even) > * { background: #20242f; }
 .turn-table th:first-child { width: 4rem; }
 .turn-table tbody th { color: var(--accent); font-variant-numeric: tabular-nums; }
+.reset-note + .turn-table { margin-top: 12px; }
 .table-note { font-size: .875rem; }
 
 .assignments { margin-top: 16px; }
@@ -117,6 +118,61 @@ tbody tr:last-child > * { border-bottom: 0; }
   border-radius: 8px;
 }
 .route-map figcaption { margin-top: 8px; font-size: .85rem; color: var(--muted); }
+
+.map-dialog {
+  width: min(calc(100% - 16px), 56rem);
+  max-height: calc(100% - 16px);
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+  color: inherit;
+}
+.map-dialog::backdrop { background: rgb(0 0 0 / 80%); }
+.map-dialog-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 12px;
+}
+.map-dialog-bar button {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--raised);
+  color: inherit;
+  font: 1.55rem / 1 system-ui, sans-serif;
+  cursor: pointer;
+}
+.map-dialog-bar button:focus-visible { outline: 2px solid var(--accent); }
+.map-dialog img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: calc(100dvh - 84px);
+  object-fit: contain;
+}
+
+/* Show only the three route panels from the supplied image. */
+.victory-road-map {
+  position: relative;
+  aspect-ratio: 519 / 108;
+  overflow: hidden;
+  border-radius: 8px;
+}
+.victory-road-map img {
+  position: absolute;
+  bottom: 0;
+  left: calc(-10 / 519 * 100%);
+  width: calc(529 / 519 * 100%);
+  max-height: none;
+  border: 0;
+  border-radius: 0;
+}
 
 @media (max-width: 480px) {
   .shell { width: calc(100% - 16px); }

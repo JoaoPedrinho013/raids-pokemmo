@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Terrakion · Raids PokeMMO</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="map-dialog.js" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -23,8 +24,57 @@
   </header>
   <main class="shell">
     <h1>Terrakion</h1>
-    <p class="page-intro">O guia original já está disponível. O turno a turno será adicionado aqui.</p>
-    <a class="guide-link" href="https://docs.google.com/document/u/0/d/1dVKjIl5pzr0uo0stVEatsLL5Gesbd2mfgLy_W446D1A/mobilebasic?pli=1" target="_blank" rel="noopener">Abrir guia original de Terrakion</a>
+    <nav class="raid-jump" aria-label="Seções do guia de Terrakion">
+      <a href="#turnos">Turno a turno</a>
+      <a href="#caminho">Como chegar</a>
+    </nav>
+
+    <section aria-labelledby="turnos">
+      <h2 id="turnos">Turno a turno</h2>
+      <p class="reset-note"><strong>Quando reiniciar:</strong> o aviso do ataque de fúria deve aparecer no turno 5 para que o Quash do turno 6 coincida com o ataque. Se o timing ficar fora de sincronia, reinicie a raid e confira os atributos dos Pokémon.</p>
+      <table class="turn-table" aria-labelledby="turnos">
+        <thead>
+          <tr><th scope="col">Turno</th><th scope="col">P1</th><th scope="col">P2</th><th scope="col">P3</th><th scope="col">P4</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">1</th><td>Gyarados (Reflect)</td><td>Stantler (Trick Boss)</td><td>Exeggutor (Lucky Chant)</td><td>Pelipper (Tailwind)</td></tr>
+          <tr><th scope="row">2</th><td>Suicune (Hydro Pump)</td><td>Suicune (Hydro Pump)</td><td>Gravity</td><td>Tangrowth (Acid Spray)</td></tr>
+          <tr><th scope="row">3</th><td>Hydro Pump</td><td>Hydro Pump</td><td>Leaf Storm</td><td>Grass Knot</td></tr>
+          <tr><th scope="row">4</th><td>Hydro Pump</td><td>Cofagrigus (Trick Room)</td><td>Conkeldurr (Low Kick)</td><td>Leaf Storm</td></tr>
+          <tr><th scope="row">5</th><td>Ferrothorn (Gyro Ball)</td><td>Night Shade</td><td>Low Kick</td><td>Sableye (Tickle)</td></tr>
+          <tr><th scope="row">6</th><td>Gyro Ball</td><td>Will-O-Wisp</td><td>Low Kick</td><td>Quash</td></tr>
+          <tr><th scope="row">7</th><td>Torterra (Tickle)</td><td>Conkeldurr (Low Kick)</td><td>Staraptor (Brave Bird)</td><td>Gallade (Psycho Cut)</td></tr>
+          <tr><th scope="row">8</th><td>Tickle</td><td>Low Kick</td><td>Excadrill (Earthquake)</td><td>Excadrill (Earthquake)</td></tr>
+          <tr><th scope="row">9</th><td>Wood Hammer</td><td>Low Kick</td><td>Medicham (Low Kick)</td><td>Crobat (Tailwind)</td></tr>
+          <tr><th scope="row">10</th><td>Gallade (Psycho Cut)</td><td>Excadrill (Earthquake)</td><td>Alakazam (Psyshock)</td><td>—</td></tr>
+          <tr><th scope="row">11</th><td>Excadrill (Earthquake)</td><td>Alakazam (Psyshock)</td><td>—</td><td>—</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section aria-labelledby="caminho">
+      <h2 id="caminho">Como chegar</h2>
+      <p>A raid fica em Victory Road, em Unova. Siga o trajeto em vermelho nas três etapas do mapa, da esquerda para a direita.</p>
+      <figure class="route-map">
+        <a href="assets/terrakion-caminho.png" class="victory-road-map" data-map-dialog aria-haspopup="dialog" aria-controls="map-dialog" aria-label="Ampliar o mapa do caminho até Terrakion">
+          <img src="assets/terrakion-caminho.png" alt="Três etapas do caminho em Victory Road, com o trajeto marcado em vermelho." width="529" height="149" loading="lazy">
+        </a>
+        <figcaption>Toque no mapa para ampliar.</figcaption>
+      </figure>
+    </section>
+
+    <section aria-label="Guia original">
+      <a class="guide-link" href="https://docs.google.com/document/u/0/d/1dVKjIl5pzr0uo0stVEatsLL5Gesbd2mfgLy_W446D1A/mobilebasic?pli=1" target="_blank" rel="noopener">Abrir guia original de Terrakion</a>
+    </section>
   </main>
+  <dialog id="map-dialog" class="map-dialog" aria-labelledby="map-title">
+    <div class="map-dialog-bar">
+      <h2 id="map-title">Caminho até Terrakion</h2>
+      <form method="dialog"><button type="submit" aria-label="Fechar mapa" autofocus>×</button></form>
+    </div>
+    <div class="victory-road-map">
+      <img src="assets/terrakion-caminho.png" alt="Três etapas do caminho em Victory Road, com o trajeto marcado em vermelho." width="529" height="149" loading="lazy">
+    </div>
+  </dialog>
 </body>
 </html>
