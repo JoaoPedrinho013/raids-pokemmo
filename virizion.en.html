@@ -1,0 +1,576 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#151e19">
+  <title>Virizion · PokeMMO Raids</title>
+  <script src="site.js?v=4"></script>
+  <link rel="stylesheet" href="styles.css?v=4">
+  <link rel="alternate" hreflang="pt-BR" href="virizion.html">
+  <link rel="alternate" hreflang="en" href="virizion.en.html">
+  <link rel="alternate" hreflang="es" href="virizion.es.html">
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.en.html">PokeMMO Raids</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.en.html">Home</a>
+        <a href="terrakion.en.html">Terrakion</a>
+        <a href="virizion.en.html" aria-current="page">Virizion</a>
+        <a href="cobalion.en.html">Cobalion</a>
+        <a href="cresselia.en.html">Cresselia</a>
+        <a href="meloetta.en.html">Meloetta</a>
+        <a href="heatran.en.html">Heatran</a>
+      </nav>
+      <div class="header-controls">
+        <label class="language-control" for="site-language"><span>Language</span><select id="site-language"><option value="pt">Portuguese</option><option value="en" selected>English</option><option value="es">Spanish</option></select></label>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle theme"><span aria-hidden="true">☀</span></button>
+      </div>
+    </div>
+  </header>
+  <main class="shell">
+    <h1>Virizion</h1>
+    <nav class="raid-jump" aria-label="Virizion guide sections">
+      <a href="#turnos">Turn by turn</a>
+      <a href="#times">Teams by player</a>
+    </nav>
+    <section aria-labelledby="turnos">
+      <h2 id="turnos">Turn by turn</h2>
+      <table class="turn-table turn-table-with-hp" aria-labelledby="turnos">
+        <thead>
+          <tr><th scope="col">Turn</th><th scope="col">P1</th><th scope="col">P2</th><th scope="col">P3</th><th scope="col">P4</th><th scope="col">HP</th></tr>
+        </thead>
+        <tbody>
+          <tr aria-describedby="turno-1-nota">
+            <th scope="row">1</th>
+            <td><strong>Jynx</strong><br>Lucky Chant</td>
+            <td><strong>Jynx</strong><br>Reflect</td>
+            <td><strong>Jynx</strong><br>Trick</td>
+            <td><strong>Mamoswine</strong><br>Icicle Spear on Virizion</td>
+            <td>96.5%</td>
+          </tr>
+          <tr class="turn-note"><td colspan="6" id="turno-1-nota"><strong>Reset until Icicle Spear hits at least four times.</strong> If Mamoswine is too bulky, reset until all Pokémon on the field are knocked out.</td></tr>
+          <tr>
+            <th scope="row">2</th>
+            <td><strong>Skarmory</strong><br>Brave Bird</td>
+            <td><strong>Skarmory</strong><br>Brave Bird</td>
+            <td><strong>Skarmory</strong><br>Brave Bird</td>
+            <td><strong>Skarmory</strong><br>Brave Bird</td>
+            <td>80%</td>
+          </tr>
+          <tr aria-describedby="turno-3-nota">
+            <th scope="row">3</th>
+            <td>Brave Bird</td>
+            <td>Brave Bird</td>
+            <td>Brave Bird</td>
+            <td>Brave Bird</td>
+            <td>63.5%</td>
+          </tr>
+          <tr class="turn-note"><td colspan="6" id="turno-3-nota">If a Skarmory faints after getting its attack off, send in Staraptor and use Roost. This can make turn 5 less predictable. <strong>Reset if a Skarmory faints before attacking.</strong></td></tr>
+          <tr aria-describedby="turno-4-nota">
+            <th scope="row">4</th>
+            <td>Brave Bird</td>
+            <td>Brave Bird</td>
+            <td>Roost</td>
+            <td>Roost</td>
+            <td>63%</td>
+          </tr>
+          <tr class="turn-note"><td colspan="6" id="turno-4-nota">If P3's or P4's Skarmory survives, use Roost. On the following turn, it can stay in that slot instead of Staraptor and use Brave Bird.</td></tr>
+          <tr aria-describedby="turno-5-nota">
+            <th scope="row">5</th>
+            <td><strong>Staraptor</strong><br>Brave Bird</td>
+            <td><strong>Staraptor</strong><br>Brave Bird</td>
+            <td><strong>Staraptor</strong><br>Brave Bird<br>or <strong>Skarmory</strong><br>Brave Bird</td>
+            <td><strong>Staraptor</strong><br>Brave Bird<br>or <strong>Skarmory</strong><br>Brave Bird</td>
+            <td>46.5%</td>
+          </tr>
+          <tr class="turn-note"><td colspan="6" id="turno-5-nota">Staraptor is unlikely to faint, at about 1 in 256. <strong>Reset if any Staraptor faints.</strong></td></tr>
+          <tr aria-describedby="turno-6-nota">
+            <th scope="row">6</th>
+            <td>Final Gambit</td>
+            <td>Final Gambit</td>
+            <td>Final Gambit</td>
+            <td>Final Gambit</td>
+            <td>46.5%</td>
+          </tr>
+          <tr class="turn-note"><td colspan="6" id="turno-6-nota">The strategy still works if no Final Gambit lands.</td></tr>
+          <tr>
+            <th scope="row">7</th>
+            <td><strong>Gliscor</strong><br>Acrobatics</td>
+            <td><strong>Gliscor</strong><br>Acrobatics</td>
+            <td><strong>Gliscor</strong><br>Acrobatics</td>
+            <td><strong>Jynx</strong><br>Lucky Chant</td>
+            <td>34.5%</td>
+          </tr>
+          <tr aria-describedby="turno-8-nota">
+            <th scope="row">8</th>
+            <td>Brick Break</td>
+            <td>Brick Break</td>
+            <td>Gliscor faints</td>
+            <td><strong>Metagross</strong><br>Trick</td>
+            <td>34.5%</td>
+          </tr>
+          <tr class="turn-note"><td colspan="6" id="turno-8-nota">The strategy still works if no Brick Break lands. If any Gliscor survives, send out Metagross on turn 10.</td></tr>
+          <tr aria-describedby="turno-9-nota">
+            <th scope="row">9</th>
+            <td><strong>Metagross</strong><br>Brick Break with Jaboca Berry</td>
+            <td><strong>Metagross</strong><br>Brick Break with Jaboca Berry</td>
+            <td><strong>Metagross</strong><br>Reflect with Jaboca Berry</td>
+            <td>Aerial Ace</td>
+            <td>32.5%</td>
+          </tr>
+          <tr class="turn-note"><td colspan="6" id="turno-9-nota">P4's Metagross will probably faint this turn. Select Aerial Ace anyway.</td></tr>
+          <tr aria-describedby="turno-10-nota">
+            <th scope="row">10</th>
+            <td>Explosion</td>
+            <td>Explosion</td>
+            <td>Explosion</td>
+            <td><strong>Garchomp</strong><br>Earthquake</td>
+            <td>28.5%</td>
+          </tr>
+          <tr class="turn-note"><td colspan="6" id="turno-10-nota">The strategy still works if no Explosion lands.</td></tr>
+          <tr>
+            <th scope="row">11</th>
+            <td><strong>Garchomp</strong><br>Dig</td>
+            <td><strong>Garchomp</strong><br>Dig</td>
+            <td><strong>Garchomp</strong><br>Dig</td>
+            <td>Dig</td>
+            <td>21%</td>
+          </tr>
+          <tr>
+            <th scope="row">12</th>
+            <td>Dig (continued)</td>
+            <td>Dig (continued)</td>
+            <td>Dig (continued)</td>
+            <td>Dig (continued)</td>
+            <td>12.5%</td>
+          </tr>
+          <tr aria-describedby="turno-13-nota">
+            <th scope="row">13</th>
+            <td>Dig</td>
+            <td>Dig</td>
+            <td>Dig</td>
+            <td>Dig</td>
+            <td>5%</td>
+          </tr>
+          <tr class="turn-note"><td colspan="6" id="turno-13-nota">Watch for Sceptile or Farfetch’d hitting Virizion with Night Slash and activating Justified. You can still win. A streak of critical hits can also put the run at risk.</td></tr>
+          <tr>
+            <th scope="row">14</th>
+            <td>Dig (continued)</td>
+            <td>Dig (continued)</td>
+            <td>Dig (continued)</td>
+            <td>Dig (continued)</td>
+            <td>5%</td>
+          </tr>
+          <tr>
+            <th scope="row">15</th>
+            <td>Dig</td>
+            <td>Dig</td>
+            <td>Dig</td>
+            <td>Dig</td>
+            <td>0%</td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="table-note">Virizion's HP values are approximate through turn 14. “Dig (continued)” is the move's second turn.</p>
+    </section>
+
+    <section aria-label="Original guide">
+      <a class="guide-link" href="https://docs.google.com/document/d/1mSEyNFDYefii9D0Ep3HuqbGqdvt5dGB-JngnOiDyGsw/edit?tab=t.0" target="_blank" rel="noopener">Open the original guide for Virizion</a>
+    </section>
+
+    <section aria-labelledby="times">
+      <h2 id="times">Teams by player</h2>
+      <p class="table-note">HP = Hit Points · Atk = Attack · Def = Defense · Spe = Speed</p>
+      <nav class="team-picker" aria-label="Teams from P1 to P4">
+        <a href="#time-p1">P1</a>
+        <a href="#time-p2">P2</a>
+        <a href="#time-p3">P3</a>
+        <a href="#time-p4">P4</a>
+      </nav>
+      <details class="team-player" id="time-p1" open>
+        <summary>P1</summary>
+        <div class="team-builds">
+          <article class="team-build">
+            <div class="pokemon-portrait"><img src="assets/pokemon/jynx.png" alt="" width="475" height="475" loading="lazy" decoding="async"></div>
+            <div class="pokemon-data">
+              <h3>Jynx (female)</h3>
+              <dl>
+                <dt>Item</dt><dd>Choice Scarf</dd>
+                <dt>Ability</dt><dd>Oblivious</dd>
+                <dt>Nature</dt><dd>Timid, Hasty, Naive, Jolly</dd>
+                <dt>IVs</dt><dd>30+ Spe</dd>
+                <dt>EVs</dt><dd>252 Spe</dd>
+                <dt>Moves</dt><dd class="moves-list"><span class="move-pill">Lucky Chant</span></dd>
+              </dl>
+            </div>
+          </article>
+          <article class="team-build">
+            <div class="pokemon-portrait"><img src="assets/pokemon/skarmory.png" alt="" width="475" height="475" loading="lazy" decoding="async"></div>
+            <div class="pokemon-data">
+              <h3>Skarmory</h3>
+              <dl>
+                <dt>Item</dt><dd>Iapapa Berry</dd>
+                <dt>Ability</dt><dd>Any</dd>
+                <dt>Nature</dt><dd>Impish, Lax, Relaxed</dd>
+                <dt>IVs</dt><dd>31 HP / 31 Atk / 31 Def</dd>
+                <dt>EVs</dt><dd>220 HP / 36 Atk / 252 Def</dd>
+                <dt>Moves</dt><dd class="moves-list"><span class="move-pill">Brave Bird</span></dd>
+              </dl>
+            </div>
+          </article>
+          <article class="team-build">
+            <div class="pokemon-portrait"><img src="assets/pokemon/staraptor.png" alt="" width="475" height="475" loading="lazy" decoding="async"></div>
+            <div class="pokemon-data">
+              <h3>Staraptor</h3>
+              <dl>
+                <dt>Item</dt><dd>Figy Berry</dd>
+                <dt>Ability</dt><dd>Intimidate</dd>
+                <dt>Nature</dt><dd>Impish, Lax, Relaxed</dd>
+                <dt>IVs</dt><dd>31 HP / 31 Def</dd>
+                <dt>EVs</dt><dd>252 HP / 252 Def</dd>
+                <dt>Moves</dt><dd class="moves-list"><span class="move-pill">Brave Bird</span> <span class="move-pill">Final Gambit</span> <span class="move-pill">Roost</span></dd>
+              </dl>
+            </div>
+          </article>
+          <article class="team-build">
+            <div class="pokemon-portrait"><img src="assets/pokemon/gliscor.png" alt="" width="475" height="475" loading="lazy" decoding="async"></div>
+            <div class="pokemon-data">
+              <h3>Gliscor</h3>
+              <dl>
+                <dt>Item</dt><dd>Flying Gem</dd>
+                <dt>Ability</dt><dd>Any</dd>
+                <dt>Nature</dt><dd>Impish, Lax, Relaxed</dd>
+                <dt>IVs</dt><dd>31 HP / 31 Atk / 31 Def</dd>
+                <dt>EVs</dt><dd>252 HP / 36 Atk / 220 Def</dd>
+                <dt>Moves</dt><dd class="moves-list"><span class="move-pill">Acrobatics</span> <span class="move-pill">Brick Break</span></dd>
+              </dl>
+            </div>
+          </article>
+          <article class="team-build">
+            <div class="pokemon-portrait"><img src="assets/pokemon/metagross.png" alt="" width="475" height="475" loading="lazy" decoding="async"></div>
+            <div class="pokemon-data">
+              <h3>Metagross</h3>
+              <dl>
+                <dt>Item</dt><dd>Jaboca Berry</dd>
+                <dt>Ability</dt><dd>Clear Body</dd>
+                <dt>Nature</dt><dd>Impish, Lax, Relaxed</dd>
+                <dt>IVs</dt><dd>31 HP / 31 Atk / 31 Def</dd>
+                <dt>EVs</dt><dd>252 HP / 128 Atk / 128 Def</dd>
+                <dt>Moves</dt><dd class="moves-list"><span class="move-pill">Brick Break</span> <span class="move-pill">Explosion</span></dd>
+              </dl>
+            </div>
+          </article>
+          <article class="team-build">
+            <div class="pokemon-portrait"><img src="assets/pokemon/garchomp.png" alt="" width="475" height="475" loading="lazy" decoding="async"></div>
+            <div class="pokemon-data">
+              <h3>Garchomp</h3>
+              <dl>
+                <dt>Item</dt><dd>Rocky Helmet</dd>
+                <dt>Ability</dt><dd>Rough Skin</dd>
+                <dt>Nature</dt><dd>Impish, Lax</dd>
+                <dt>IVs</dt><dd>31 HP / 31 Atk / 31 Def / 25+ Spe</dd>
+                <dt>EVs</dt><dd>252 HP / 4 Atk / 252 Def</dd>
+                <dt>Moves</dt><dd class="moves-list"><span class="move-pill">Dig</span></dd>
+              </dl>
+            </div>
+          </article>
+        </div>
+      </details>
+      <details class="team-player" id="time-p2">
+        <summary>P2</summary>
+        <div class="team-builds">
+          <article class="team-build">
+            <div class="pokemon-portrait"><img src="assets/pokemon/jynx.png" alt="" width="475" height="475" loading="lazy" decoding="async"></div>
+            <div class="pokemon-data">
+              <h3>Jynx (female)</h3>
+              <dl>
+                <dt>Item</dt><dd>Light Clay</dd>
+                <dt>Ability</dt><dd>Oblivious</dd>
+                <dt>Nature</dt><dd>Timid, Hasty, Naive, Jolly</dd>
+                <dt>IVs</dt><dd>30+ Spe</dd>
+                <dt>EVs</dt><dd>252 Spe</dd>
+                <dt>Moves</dt><dd class="moves-list"><span class="move-pill">Reflect</span></dd>
+              </dl>
+            </div>
+          </article>
+          <article class="team-build">
+            <div class="pokemon-portrait"><img src="assets/pokemon/skarmory.png" alt="" width="475" height="475" loading="lazy" decoding="async"></div>
+            <div class="pokemon-data">
+              <h3>Skarmory</h3>
+              <dl>
+                <dt>Item</dt><dd>Iapapa Berry</dd>
+                <dt>Ability</dt><dd>Any</dd>
+                <dt>Nature</dt><dd>Impish, Lax, Relaxed</dd>
+                <dt>IVs</dt><dd>31 HP / 31 Atk / 31 Def</dd>
+                <dt>EVs</dt><dd>220 HP / 36 Atk / 252 Def</dd>
+                <dt>Moves</dt><dd class="moves-list"><span class="move-pill">Brave Bird</span></dd>
+              </dl>
+            </div>
+          </article>
+          <article class="team-build">
+            <div class="pokemon-portrait"><img src="assets/pokemon/staraptor.png" alt="" width="475" height="475" loading="lazy" decoding="async"></div>
+            <div class="pokemon-data">
+              <h3>Staraptor</h3>
+              <dl>
+                <dt>Item</dt><dd>Figy Berry</dd>
+                <dt>Ability</dt><dd>Intimidate</dd>
+                <dt>Nature</dt><dd>Impish, Lax, Relaxed</dd>
+                <dt>IVs</dt><dd>31 HP / 31 Def</dd>
+                <dt>EVs</dt><dd>252 HP / 252 Def</dd>
+                <dt>Moves</dt><dd class="moves-list"><span class="move-pill">Brave Bird</span> <span class="move-pill">Final Gambit</span> <span class="move-pill">Roost</span></dd>
+              </dl>
+            </div>
+          </article>
+          <article class="team-build">
+            <div class="pokemon-portrait"><img src="assets/pokemon/gliscor.png" alt="" width="475" height="475" loading="lazy" decoding="async"></div>
+            <div class="pokemon-data">
+              <h3>Gliscor</h3>
+              <dl>
+                <dt>Item</dt><dd>Flying Gem</dd>
+                <dt>Ability</dt><dd>Any</dd>
+                <dt>Nature</dt><dd>Impish, Lax, Relaxed</dd>
+                <dt>IVs</dt><dd>31 HP / 31 Atk / 31 Def</dd>
+                <dt>EVs</dt><dd>252 HP / 36 Atk / 220 Def</dd>
+                <dt>Moves</dt><dd class="moves-list"><span class="move-pill">Acrobatics</span> <span class="move-pill">Brick Break</span></dd>
+              </dl>
+            </div>
+          </article>
+          <article class="team-build">
+            <div class="pokemon-portrait"><img src="assets/pokemon/metagross.png" alt="" width="475" height="475" loading="lazy" decoding="async"></div>
+            <div class="pokemon-data">
+              <h3>Metagross</h3>
+              <dl>
+                <dt>Item</dt><dd>Jaboca Berry</dd>
+                <dt>Ability</dt><dd>Clear Body</dd>
+                <dt>Nature</dt><dd>Impish, Lax, Relaxed</dd>
+                <dt>IVs</dt><dd>31 HP / 31 Atk / 31 Def</dd>
+                <dt>EVs</dt><dd>252 HP / 128 Atk / 128 Def</dd>
+                <dt>Moves</dt><dd class="moves-list"><span class="move-pill">Brick Break</span> <span class="move-pill">Explosion</span></dd>
+              </dl>
+            </div>
+          </article>
+          <article class="team-build">
+            <div class="pokemon-portrait"><img src="assets/pokemon/garchomp.png" alt="" width="475" height="475" loading="lazy" decoding="async"></div>
+            <div class="pokemon-data">
+              <h3>Garchomp</h3>
+              <dl>
+                <dt>Item</dt><dd>Rocky Helmet</dd>
+                <dt>Ability</dt><dd>Rough Skin</dd>
+                <dt>Nature</dt><dd>Impish, Lax</dd>
+                <dt>IVs</dt><dd>31 HP / 31 Atk / 31 Def / 25+ Spe</dd>
+                <dt>EVs</dt><dd>252 HP / 4 Atk / 252 Def</dd>
+                <dt>Moves</dt><dd class="moves-list"><span class="move-pill">Dig</span></dd>
+              </dl>
+            </div>
+          </article>
+        </div>
+      </details>
+      <details class="team-player" id="time-p3">
+        <summary>P3</summary>
+        <div class="team-builds">
+          <article class="team-build">
+            <div class="pokemon-portrait"><img src="assets/pokemon/jynx.png" alt="" width="475" height="475" loading="lazy" decoding="async"></div>
+            <div class="pokemon-data">
+              <h3>Jynx (female)</h3>
+              <dl>
+                <dt>Item</dt><dd>Flame Orb</dd>
+                <dt>Ability</dt><dd>Oblivious</dd>
+                <dt>Nature</dt><dd>Timid, Hasty, Naive, Jolly</dd>
+                <dt>IVs</dt><dd>30+ Spe</dd>
+                <dt>EVs</dt><dd>252 Spe</dd>
+                <dt>Moves</dt><dd class="moves-list"><span class="move-pill">Trick</span></dd>
+              </dl>
+            </div>
+          </article>
+          <article class="team-build">
+            <div class="pokemon-portrait"><img src="assets/pokemon/skarmory.png" alt="" width="475" height="475" loading="lazy" decoding="async"></div>
+            <div class="pokemon-data">
+              <h3>Skarmory</h3>
+              <dl>
+                <dt>Item</dt><dd>Iapapa Berry</dd>
+                <dt>Ability</dt><dd>Any</dd>
+                <dt>Nature</dt><dd>Impish, Lax, Relaxed</dd>
+                <dt>IVs</dt><dd>31 HP / 31 Atk / 31 Def</dd>
+                <dt>EVs</dt><dd>240 HP / 36 Atk / 232 Def</dd>
+                <dt>Moves</dt><dd class="moves-list"><span class="move-pill">Brave Bird</span> <span class="move-pill">Roost</span></dd>
+              </dl>
+            </div>
+          </article>
+          <article class="team-build">
+            <div class="pokemon-portrait"><img src="assets/pokemon/staraptor.png" alt="" width="475" height="475" loading="lazy" decoding="async"></div>
+            <div class="pokemon-data">
+              <h3>Staraptor</h3>
+              <dl>
+                <dt>Item</dt><dd>Figy Berry</dd>
+                <dt>Ability</dt><dd>Reckless</dd>
+                <dt>Nature</dt><dd>Impish, Lax, Relaxed</dd>
+                <dt>IVs</dt><dd>31 HP / 31 Def</dd>
+                <dt>EVs</dt><dd>252 HP / 252 Def</dd>
+                <dt>Moves</dt><dd class="moves-list"><span class="move-pill">Brave Bird</span> <span class="move-pill">Final Gambit</span> <span class="move-pill">Roost</span></dd>
+              </dl>
+            </div>
+          </article>
+          <article class="team-build">
+            <div class="pokemon-portrait"><img src="assets/pokemon/gliscor.png" alt="" width="475" height="475" loading="lazy" decoding="async"></div>
+            <div class="pokemon-data">
+              <h3>Gliscor</h3>
+              <dl>
+                <dt>Item</dt><dd>Flying Gem</dd>
+                <dt>Ability</dt><dd>Any</dd>
+                <dt>Nature</dt><dd>Impish, Lax, Relaxed</dd>
+                <dt>IVs</dt><dd>31 HP / 31 Atk / 31 Def</dd>
+                <dt>EVs</dt><dd>252 HP / 36 Atk / 0 Def</dd>
+                <dt>Moves</dt><dd class="moves-list"><span class="move-pill">Acrobatics</span></dd>
+              </dl>
+            </div>
+          </article>
+          <article class="team-build">
+            <div class="pokemon-portrait"><img src="assets/pokemon/metagross.png" alt="" width="475" height="475" loading="lazy" decoding="async"></div>
+            <div class="pokemon-data">
+              <h3>Metagross</h3>
+              <dl>
+                <dt>Item</dt><dd>Jaboca Berry</dd>
+                <dt>Ability</dt><dd>Clear Body</dd>
+                <dt>Nature</dt><dd>Impish, Lax, Relaxed</dd>
+                <dt>IVs</dt><dd>31 HP / 31 Atk / 31 Def</dd>
+                <dt>EVs</dt><dd>252 HP / 128 Atk / 128 Def</dd>
+                <dt>Moves</dt><dd class="moves-list"><span class="move-pill">Reflect</span> <span class="move-pill">Explosion</span></dd>
+              </dl>
+            </div>
+          </article>
+          <article class="team-build">
+            <div class="pokemon-portrait"><img src="assets/pokemon/garchomp.png" alt="" width="475" height="475" loading="lazy" decoding="async"></div>
+            <div class="pokemon-data">
+              <h3>Garchomp</h3>
+              <dl>
+                <dt>Item</dt><dd>Rocky Helmet</dd>
+                <dt>Ability</dt><dd>Rough Skin</dd>
+                <dt>Nature</dt><dd>Impish, Lax</dd>
+                <dt>IVs</dt><dd>31 HP / 31 Atk / 31 Def / 25+ Spe</dd>
+                <dt>EVs</dt><dd>252 HP / 4 Atk / 252 Def</dd>
+                <dt>Moves</dt><dd class="moves-list"><span class="move-pill">Dig</span></dd>
+              </dl>
+            </div>
+          </article>
+        </div>
+      </details>
+      <details class="team-player" id="time-p4">
+        <summary>P4</summary>
+        <div class="team-builds">
+          <article class="team-build">
+            <div class="pokemon-portrait"><img src="assets/pokemon/mamoswine.png" alt="" width="475" height="475" loading="lazy" decoding="async"></div>
+            <div class="pokemon-data">
+              <h3>Mamoswine</h3>
+              <dl>
+                <dt>Item</dt><dd>Choice Scarf</dd>
+                <dt>Ability</dt><dd>Oblivious</dd>
+                <dt>Nature</dt><dd>Adamant, Naughty, Lonely</dd>
+                <dt>IVs</dt><dd>Adamant or Naughty: less than 16 HP / 31 Atk / less than 16 Def<br>Lonely: 31 Atk / less than 27 Def</dd>
+                <dt>EVs</dt><dd>252 Atk / 252 Spe</dd>
+                <dt>Moves</dt><dd class="moves-list"><span class="move-pill">Icicle Spear</span></dd>
+              </dl>
+            </div>
+          </article>
+          <article class="team-build">
+            <div class="pokemon-portrait"><img src="assets/pokemon/skarmory.png" alt="" width="475" height="475" loading="lazy" decoding="async"></div>
+            <div class="pokemon-data">
+              <h3>Skarmory</h3>
+              <dl>
+                <dt>Item</dt><dd>Iapapa Berry</dd>
+                <dt>Ability</dt><dd>Any</dd>
+                <dt>Nature</dt><dd>Impish, Lax, Relaxed</dd>
+                <dt>IVs</dt><dd>31 HP / 31 Atk / 31 Def</dd>
+                <dt>EVs</dt><dd>240 HP / 36 Atk / 232 Def</dd>
+                <dt>Moves</dt><dd class="moves-list"><span class="move-pill">Brave Bird</span> <span class="move-pill">Roost</span></dd>
+              </dl>
+            </div>
+          </article>
+          <article class="team-build">
+            <div class="pokemon-portrait"><img src="assets/pokemon/staraptor.png" alt="" width="475" height="475" loading="lazy" decoding="async"></div>
+            <div class="pokemon-data">
+              <h3>Staraptor</h3>
+              <dl>
+                <dt>Item</dt><dd>Figy Berry</dd>
+                <dt>Ability</dt><dd>Reckless</dd>
+                <dt>Nature</dt><dd>Impish, Lax, Relaxed</dd>
+                <dt>IVs</dt><dd>31 HP / 31 Def</dd>
+                <dt>EVs</dt><dd>252 HP / 252 Def</dd>
+                <dt>Moves</dt><dd class="moves-list"><span class="move-pill">Brave Bird</span> <span class="move-pill">Final Gambit</span> <span class="move-pill">Roost</span></dd>
+              </dl>
+            </div>
+          </article>
+          <article class="team-build">
+            <div class="pokemon-portrait"><img src="assets/pokemon/jynx.png" alt="" width="475" height="475" loading="lazy" decoding="async"></div>
+            <div class="pokemon-data">
+              <h3>Jynx (female)</h3>
+              <dl>
+                <dt>Item</dt><dd>Focus Sash</dd>
+                <dt>Ability</dt><dd>Oblivious</dd>
+                <dt>Nature</dt><dd>Timid, Hasty, Naive, Jolly</dd>
+                <dt>IVs</dt><dd>30+ Spe</dd>
+                <dt>EVs</dt><dd>252 Spe</dd>
+                <dt>Moves</dt><dd class="moves-list"><span class="move-pill">Lucky Chant</span></dd>
+              </dl>
+            </div>
+          </article>
+          <article class="team-build">
+            <div class="pokemon-portrait"><img src="assets/pokemon/metagross.png" alt="" width="475" height="475" loading="lazy" decoding="async"></div>
+            <div class="pokemon-data">
+              <h3>Metagross</h3>
+              <dl>
+                <dt>Item</dt><dd>Flame Orb</dd>
+                <dt>Ability</dt><dd>Clear Body</dd>
+                <dt>Nature</dt><dd>Impish, Lax, Relaxed</dd>
+                <dt>IVs</dt><dd>31 HP / 31 Atk / 31 Def</dd>
+                <dt>EVs</dt><dd>252 HP / 4 Atk / 252 Def</dd>
+                <dt>Moves</dt><dd class="moves-list"><span class="move-pill">Trick</span> <span class="move-pill">Aerial Ace</span> <span class="move-pill">Explosion</span></dd>
+              </dl>
+            </div>
+          </article>
+          <article class="team-build">
+            <div class="pokemon-portrait"><img src="assets/pokemon/garchomp.png" alt="" width="475" height="475" loading="lazy" decoding="async"></div>
+            <div class="pokemon-data">
+              <h3>Garchomp</h3>
+              <dl>
+                <dt>Item</dt><dd>Rocky Helmet</dd>
+                <dt>Ability</dt><dd>Rough Skin</dd>
+                <dt>Nature</dt><dd>Impish, Lax</dd>
+                <dt>IVs</dt><dd>31 HP / 31 Atk / 31 Def / 25+ Spe</dd>
+                <dt>EVs</dt><dd>252 HP / 4 Atk / 252 Def</dd>
+                <dt>Moves</dt><dd class="moves-list"><span class="move-pill">Earthquake</span> <span class="move-pill">Dig</span></dd>
+              </dl>
+            </div>
+          </article>
+        </div>
+      </details>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a href="divisao.en.html">Team assignments</a>
+      <a href="https://github.com/PokeAPI/sprites" target="_blank" rel="noopener">Artwork from PokéAPI</a>
+    </div>
+    <p class="shell footer-credit">Site by Azien - X, <time datetime="2026-12">12/2026</time></p>
+  </footer>
+  <nav class="app-nav" aria-label="Quick navigation">
+    <a href="index.en.html"><span class="app-nav-icon" aria-hidden="true">⌂</span>Home</a>
+    <a href="index.en.html#raids" data-raid-menu aria-controls="raid-sheet" aria-haspopup="dialog" aria-current="true"><span class="app-nav-icon" aria-hidden="true">▦</span>Raids</a>
+    <a href="#turnos"><span class="app-nav-icon" aria-hidden="true">☷</span>Turns</a>
+    <a href="#times"><span class="app-nav-icon" aria-hidden="true">♙</span>Teams</a>
+  </nav>
+  <dialog id="raid-sheet" class="raid-sheet" aria-labelledby="raid-sheet-title">
+    <div class="sheet-heading"><h2 id="raid-sheet-title">Choose a raid</h2><form method="dialog"><button aria-label="Close raid list" autofocus>×</button></form></div>
+    <nav class="sheet-links" aria-label="Raid guides">
+        <a href="terrakion.en.html">Terrakion</a>
+        <a href="virizion.en.html" aria-current="page">Virizion</a>
+        <a href="cobalion.en.html">Cobalion</a>
+        <a href="cresselia.en.html">Cresselia</a>
+        <a href="meloetta.en.html">Meloetta</a>
+        <a href="heatran.en.html">Heatran</a>
+    </nav>
+  </dialog>
+</body>
+</html>

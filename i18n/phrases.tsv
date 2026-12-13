@@ -1,0 +1,171 @@
+Os exemplos de P3 são alternativas ao espalhamento de EVs da ficha para acertar a ordem do turno 5. Meloetta tem 88 de Velocidade como referência para P4. A ficha de Escavalier indica 216 EVs de Spe, e o cálculo ilustrativo usa 252.	The P3 examples give alternative EV spreads to get the turn 5 order right. Meloetta's Speed of 88 is the benchmark for P4. Escavalier's build lists 216 Speed EVs, while the example calculation uses 252.	Los ejemplos de P3 ofrecen distribuciones alternativas de EV para respetar el orden del turno 5. Los 88 de Velocidad de Meloetta sirven de referencia para P4. La ficha de Escavalier indica 216 EV de Velocidad y el cálculo de ejemplo usa 252.
+o aviso do ataque de fúria deve aparecer no turno 5 para que o Quash do turno 6 coincida com o ataque. Se o timing ficar fora de sincronia, reinicie a raid e confira os atributos dos Pokémon.	the enrage warning should appear on turn 5 so that Quash lines up with the attack on turn 6. If the timing is off, reset the raid and check your Pokémon's stats.	el aviso de furia debe aparecer en el turno 5 para que Quash coincida con el ataque en el turno 6. Si no coinciden, reinicia la incursión y revisa las estadísticas de tus Pokémon.
+O Empoleon de P1 usa Brine no turno 13. Para a última vaga de P4, a ficha segue o sprite e o turno a turno, que apontam Krookodile. O cabeçalho do print identifica essa vaga como Tyranitar.	P1's Empoleon uses Brine on turn 13. P4's last slot follows the sprite and the turn-by-turn guide, both of which show Krookodile. The screenshot header labels that slot Tyranitar.	El Empoleon de P1 usa Brine en el turno 13. La última plaza de P4 sigue la imagen y el paso a paso, que muestran a Krookodile. El encabezado de la captura indica Tyranitar en esa plaza.
+Fique atento se Sceptile ou Farfetch’d acertar Virizion com Night Slash e ativar Justified. Ainda dá para vencer. Uma sequência de acertos críticos também pode comprometer a tentativa.	Watch for Sceptile or Farfetch’d hitting Virizion with Night Slash and activating Justified. You can still win. A streak of critical hits can also put the run at risk.	Vigila si Sceptile o Farfetch’d golpea a Virizion con Night Slash y activa Justified. Aún puedes ganar. Una racha de golpes críticos también puede complicar el intento.
+Para voltar, use Dig com Garchomp para sair da caverna e Fly com Pelipper para ir ao Centro Pokémon. Outra opção é sair do jogo e cancelar a sessão para retornar ao Centro Pokémon.	To return, use Dig with Garchomp to leave the cave, then Fly with Pelipper to the Pokémon Center. You can also log out and cancel the session to return to the Pokémon Center.	Para regresar, usa Dig con Garchomp para salir de la cueva y Fly con Pelipper para ir al Centro Pokémon. También puedes salir del juego y cancelar la sesión para volver al Centro Pokémon.
+Escolha uma raid para consultar a estratégia turno a turno, os avisos de reinício e as fichas de P1 a P4. As fichas reúnem golpes, itens, habilidades, naturezas, IVs e EVs.	Choose a raid to see its turn-by-turn strategy, reset conditions, and builds for P1 through P4. Each build lists moves, held items, abilities, natures, IVs, and EVs.	Elige una incursión para consultar la estrategia turno a turno, los avisos de reinicio y las fichas de J1 a J4. Cada ficha incluye movimientos, objetos, habilidades, naturalezas, IV y EV.
+Se Meloetta mudar de forma com +4 e os Slowbro tiverem menos de 25 IVs de Ataque Especial, use as faixas do guia para decidir se vale seguir com a tentativa.	If Meloetta changes form at +4 and the Slowbro have less than 25 Special Attack IVs, use the guide's damage ranges to decide whether to continue the run.	Si Meloetta cambia de forma con +4 y los Slowbro tienen menos de 25 IV de Ataque Especial, usa los rangos de daño de la guía para decidir si continúas el intento.
+Todos os Pokémon estão no nível 100. HP = PS · Atk = Ataque · Def = Defesa · SpA = At. Esp. · SpD = Def. Esp. · Spe = Velocidade · HA = habilidade oculta.	All Pokémon are level 100. Atk = Attack · Def = Defense · SpA = Special Attack · SpD = Special Defense · Spe = Speed · HA = Hidden Ability.	Todos los Pokémon están al nivel 100. PS = puntos de salud · Atq. = Ataque · Def. = Defensa · At. Esp. = Ataque Especial · Def. Esp. = Defensa Especial · Vel. = Velocidad · HO = habilidad oculta.
+Se estiver sem as ocarinas, leve Surf no Pelipper e Rock Climb no Garchomp. Distribua Strength e Rock Smash entre Hydreigon, Gallade e Garchomp.	If you lack the ocarinas, put Surf on Pelipper and Rock Climb on Garchomp. Assign Strength and Rock Smash to Hydreigon, Gallade, or Garchomp.	Si te faltan las ocarinas, lleva Surf en Pelipper y Rock Climb en Garchomp. Reparte Strength y Rock Smash entre Hydreigon, Gallade y Garchomp.
+Se o Skarmory de P3 ou P4 sobreviver, use Roost. No turno seguinte, ele pode ficar no lugar do Staraptor dessa posição e usar Brave Bird.	If P3's or P4's Skarmory survives, use Roost. On the following turn, it can stay in that slot instead of Staraptor and use Brave Bird.	Si sobrevive el Skarmory de J3 o J4, usa Roost. En el turno siguiente puede quedarse en esa plaza en lugar de Staraptor y usar Brave Bird.
+atrai a IA de Chimecho, que o considera um alvo mais fácil de confundir. Safeguard bloqueia a confusão e mantém o foco de Chimecho nele.	makes Chimecho's AI see Slowbro as an easier target for confusion. Safeguard prevents confusion while keeping Chimecho focused on it.	hace que la IA de Chimecho considere a Slowbro un objetivo más fácil de confundir. Safeguard evita la confusión y mantiene la atención de Chimecho en él.
+mantenha a Def. Esp. entre 20 e 25 para atrair Exploud. A Velocidade deve ficar acima da do Slowbro de P2 e abaixo da do Slowbro de P4.	keep Special Defense IVs between 20 and 25 to draw Exploud's attacks. It must be faster than P2's Slowbro and slower than P4's.	mantén entre 20 y 25 IV de Defensa Especial para atraer a Exploud. Debe ser más rápido que el Slowbro de J2 y más lento que el de J4.
+Estratégia Starfall de AYYA, MOVE, ASUS, iboki e gsboading, revisada por RogueMaster (Phoebe) / Nhien. Guia em PDF de iPhobos.	Starfall strategy by AYYA, MOVE, ASUS, iboki, and gsboading, revised by RogueMaster (Phoebe) / Nhien. PDF guide by iPhobos.	Estrategia Starfall de AYYA, MOVE, ASUS, iboki y gsboading, revisada por RogueMaster (Phoebe) / Nhien. Guía en PDF de iPhobos.
+O traço indica campo sem requisito informado. “2×31” e “5×31” mantêm a quantidade de IVs perfeitos indicada na referência.	A dash marks an unspecified requirement. “2×31” and “5×31” give the number of perfect IVs from the source.	El guion marca un requisito sin especificar. «2×31» y «5×31» indican la cantidad de IV perfectos de la referencia.
+Se um Skarmory cair depois de conseguir atacar, mande Staraptor e use Roost. Isso pode deixar o turno 5 menos previsível.	If a Skarmory faints after getting its attack off, send in Staraptor and use Roost. This can make turn 5 less predictable.	Si un Skarmory cae después de atacar, saca a Staraptor y usa Roost. Esto puede hacer que el turno 5 sea menos predecible.
+O PDF mostra estes exemplos no nível 100. Confira a Velocidade resultante, já com o efeito de Iron Ball para Crawdaunt.	The PDF shows these examples at level 100. Check the resulting Speed with Iron Ball already factored in for Crawdaunt.	El PDF muestra estos ejemplos al nivel 100. Comprueba la Velocidad resultante, con el efecto de Iron Ball ya aplicado a Crawdaunt.
+A raid fica em Victory Road, em Unova. Siga o trajeto em vermelho nas três etapas do mapa, da esquerda para a direita.	The raid is on Victory Road in Unova. Follow the red route through the three map panels from left to right.	La incursión está en Victory Road, en Unova. Sigue la ruta roja en los tres paneles del mapa, de izquierda a derecha.
+use 20 a 25 IVs de Def. Esp. A ficha indica 10 IVs de Velocidade. O requisito é ser mais rápido que o Slowbro de P2.	use 20–25 Special Defense IVs. The build lists 10 Speed IVs. It must be faster than P2's Slowbro.	usa entre 20 y 25 IV de Defensa Especial. La ficha indica 10 IV de Velocidad. Debe ser más rápido que el Slowbro de J2.
+A estratégia funciona mesmo que nenhum Brick Break saia. Se algum Gliscor sobreviver, mande Metagross no turno 10.	The strategy still works if no Brick Break lands. If any Gliscor survives, send out Metagross on turn 10.	La estrategia funciona aunque no se ejecute ningún Brick Break. Si sobrevive algún Gliscor, saca a Metagross en el turno 10.
+No turno 5, “Thunder Add” segue a anotação do guia. O traço no turno 10 indica uma ação em branco na referência.	On turn 5, “Thunder Add” follows the guide's wording. A dash on turn 10 marks a blank action in the source.	En el turno 5, «Thunder Add» conserva la indicación de la guía. El guion del turno 10 marca una acción sin especificar.
+os EVs de PS provavelmente são opcionais. Kadabra, Gothitelle, Alakazam e Gardevoir são alternativas sugeridas.	the HP EVs are likely optional. Kadabra, Gothitelle, Alakazam, and Gardevoir are suggested alternatives.	los EV de PS probablemente sean opcionales. Kadabra, Gothitelle, Alakazam y Gardevoir son las alternativas sugeridas.
+Os valores de PS do Virizion são aproximados até o turno 14. “Dig (continuação)” é o segundo turno do golpe.	Virizion's HP values are approximate through turn 14. “Dig (continued)” is the move's second turn.	Los PS de Virizion son aproximados hasta el turno 14. «Dig (continuación)» es el segundo turno del movimiento.
+O traço indica campo sem requisito informado. Na natureza, +Atk indica uma opção que aumenta o Ataque.	A dash marks an unspecified requirement. For natures, +Atk means any nature that raises Attack.	El guion marca un requisito sin especificar. En la naturaleza, +Atq. significa cualquier naturaleza que aumente el Ataque.
+A coluna PS mostra os marcos de vida da Cresselia indicados no guia. O traço marca os demais turnos.	The HP column shows Cresselia's HP checkpoints from the guide. Dashes mark the other turns.	La columna de PS muestra los puntos de referencia de Cresselia indicados en la guía. El guion marca los demás turnos.
+mantenha 120 EVs de Def. Esp. e siga a distribuição da ficha. EVs extras podem alterar a estratégia.	keep Special Defense at 120 EVs and follow the build's spread. Extra EVs can change how the strategy works.	mantén 120 EV de Defensa Especial y sigue la distribución de la ficha. Los EV adicionales pueden alterar la estrategia.
+use 31 IVs de Def. Esp. para evitar que Exploud o ataque e 242 EVs de PS para Meloetta priorizá-lo.	use 31 Special Defense IVs to keep Exploud from attacking it and 242 HP EVs to make Meloetta prioritize it.	usa 31 IV de Defensa Especial para evitar que Exploud lo ataque y 242 EV de PS para que Meloetta lo priorice.
+O traço indica campo sem requisito informado. Para IVs e EVs, os atributos ausentes ficam livres.	A dash marks an unspecified requirement. Any unlisted IVs or EVs are flexible.	El guion marca un requisito sin especificar. Los IV y EV que no aparecen quedan a elección.
+Os percentuais são os PS de Meloetta ao final de cada turno. O traço indica PS sem estimativa.	Percentages show Meloetta's HP at the end of each turn. A dash marks a turn without an HP estimate.	Los porcentajes muestran los PS de Meloetta al final de cada turno. El guion marca un turno sin estimación de PS.
+A sala do Heatran fica em Stark Mountain. Saindo de um Centro Pokémon, leve estes quatro HMs:	Heatran's room is in Stark Mountain. From a Pokémon Center, bring these four HMs:	La sala de Heatran está en Stark Mountain. Desde un Centro Pokémon, lleva estas cuatro MO:
+Se Mamoswine for resistente demais, reinicie até todos os Pokémon em campo serem nocauteados.	If Mamoswine is too bulky, reset until all Pokémon on the field are knocked out.	Si Mamoswine es demasiado resistente, reinicia hasta que todos los Pokémon en el campo caigan debilitados.
+HP = PS · Atk = Ataque · Def = Defesa · SpA = At. Esp. · SpD = Def. Esp. · Spe = Velocidade	HP = Hit Points · Atk = Attack · Def = Defense · SpA = Special Attack · SpD = Special Defense · Spe = Speed	PS = puntos de salud · Atq. = Ataque · Def. = Defensa · At. Esp. = Ataque Especial · Def. Esp. = Defensa Especial · Vel. = Velocidad
+precisa de 0 IV de Velocidade, natureza Relaxed e deve ser mais lento que todos os Slowbro.	it needs 0 Speed IVs, a Relaxed nature, and less Speed than all the Slowbro.	necesita 0 IV de Velocidad, naturaleza Relaxed y ser más lento que todos los Slowbro.
+Mapa de Stark Mountain com o caminho marcado em vermelho do ponto A até a sala do Heatran.	Map of Stark Mountain with the path from point A to Heatran's room marked in red.	Mapa de Stark Mountain con el camino desde el punto A hasta la sala de Heatran marcado en rojo.
+Valores de Speed por jogador, já considerando o efeito de Iron Ball quando aplicável.	Speed values by player, with Iron Ball factored in where applicable.	Valores de Velocidad por jugador, con el efecto de Iron Ball aplicado cuando corresponde.
+Os atributos marcados como x no print ficam livres. Zeros explícitos foram mantidos.	Stats marked x in the screenshot are flexible. Explicit zeroes are shown in the builds.	Los atributos marcados con x en la captura quedan a elección. Las fichas conservan los ceros explícitos.
+O Metagross de P4 provavelmente cai neste turno. Ainda assim, selecione Aerial Ace.	P4's Metagross will probably faint this turn. Select Aerial Ace anyway.	El Metagross de J4 probablemente caerá en este turno. Aun así, selecciona Aerial Ace.
+a Velocidade de Musharna pode passar de 0 e a de Slowbro pode ser diferente de 20.	Musharna's Speed IV can be above 0 and Slowbro's can differ from 20.	el IV de Velocidad de Musharna puede ser mayor que 0 y el de Slowbro puede ser distinto de 20.
+Ajuste a Velocidade para ficar acima do Crawdaunt de P1 e do Escavalier de P2.	Adjust Speed to go before P1's Crawdaunt and P2's Escavalier.	Ajusta la Velocidad para superar al Crawdaunt de J1 y al Escavalier de J2.
+Reinicie se Meloetta não mudar de forma com pelo menos +4 em Ataque Especial.	Reset if Meloetta fails to change form with at least +4 Special Attack.	Reinicia si Meloetta no cambia de forma con al menos +4 en Ataque Especial.
+HP = PS · Atk = Ataque · SpA = At. Esp. · SpD = Def. Esp. · Spe = Velocidade	HP = Hit Points · Atk = Attack · SpA = Special Attack · SpD = Special Defense · Spe = Speed	PS = puntos de salud · Atq. = Ataque · At. Esp. = Ataque Especial · Def. Esp. = Defensa Especial · Vel. = Velocidad
+reinicie a raid até que Magmar e Torkoal apareçam juntos ao lado do Heatran.	reset the raid until Magmar and Torkoal both appear alongside Heatran.	reinicia la incursión hasta que Magmar y Torkoal aparezcan juntos junto a Heatran.
+Três etapas do caminho em Victory Road, com o trajeto marcado em vermelho.	Three sections of the route through Victory Road, with the path marked in red.	Tres tramos de Victory Road, con la ruta marcada en rojo.
+Sequência da estratégia Starfall otimizada, adaptada do guia de iPhobos.	Optimized Starfall strategy, adapted from iPhobos's guide.	Estrategia Starfall optimizada, adaptada de la guía de iPhobos.
+Use Choice Scarf no Trick. Trocar outro item muda o comportamento da IA.	Use Choice Scarf with Trick. Swapping a different item changes the AI's behavior.	Usa Choice Scarf con Trick. Intercambiar otro objeto cambia el comportamiento de la IA.
+Use 89 ou mais de Velocidade e confirme que ele ultrapassa Meloetta.	Reach at least 89 Speed and confirm that it outspeeds Meloetta.	Alcanza 89 de Velocidad o más y confirma que supera a Meloetta.
+Reinicie se Chimecho confundir Krookodile e ele acertar a si mesmo.	Reset if Chimecho confuses Krookodile and it hits itself.	Reinicia si Chimecho confunde a Krookodile y este se golpea a sí mismo.
+deve ser o mais lento dos quatro e ter Def. Esp. de pelo menos 29.	it must be the slowest of the four with at least 29 Special Defense IVs.	debe ser el más lento de los cuatro y tener al menos 29 IV de Defensa Especial.
+Meloetta fica enfurecida contra P1 neste turno, deixando P4 livre.	Meloetta enrages against P1 on this turn, leaving P4 free to act.	Meloetta se enfurece con J1 en este turno y deja a J4 libre para actuar.
+Confira quem assume cada posição e abra o guia da raid pelo nome.	Check who takes each slot, then select the raid name to open its guide.	Consulta quién ocupa cada puesto y selecciona el nombre de la incursión para abrir su guía.
+Reinicie se Meloetta não nocautear Jirachi com dois Charge Beam.	Reset if Meloetta does not knock out Jirachi with two uses of Charge Beam.	Reinicia si Meloetta no debilita a Jirachi con dos usos de Charge Beam.
+Adamant ou Naughty: menos de 16 HP / 31 Atk / menos de 16 Def	Adamant or Naughty: less than 16 HP / 31 Atk / less than 16 Def	Adamant o Naughty: menos de 16 PS / 31 Atq. / menos de 16 Def.
+Reuniclus precisa ser mais lento que os Slowbro de P1 e P2.	Reuniclus must be slower than P1's and P2's Slowbro.	Reuniclus debe ser más lento que los Slowbro de J1 y J2.
+A chance de um Staraptor cair é baixa (cerca de 1 em 256).	Staraptor is unlikely to faint, at about 1 in 256.	La probabilidad de que caiga un Staraptor es baja, alrededor de 1 entre 256.
+A estratégia funciona mesmo que nenhum Final Gambit saia.	The strategy still works if no Final Gambit lands.	La estrategia funciona aunque no se ejecute ningún Final Gambit.
+HP = PS · Atk = Ataque · Def = Defesa · Spe = Velocidade	HP = Hit Points · Atk = Attack · Def = Defense · Spe = Speed	PS = puntos de salud · Atq. = Ataque · Def. = Defensa · Vel. = Velocidad
+Reinicie se Meloetta priorizar Jirachi em vez de Raichu.	Reset if Meloetta prioritizes Jirachi over Raichu.	Reinicia si Meloetta prioriza a Jirachi en lugar de a Raichu.
+A estratégia funciona mesmo que nenhuma Explosion saia.	The strategy still works if no Explosion lands.	La estrategia funciona aunque no se ejecute ninguna Explosion.
+use uma natureza que deixe a Defesa neutra ou a reduza.	use a nature that leaves Defense unchanged or lowers it.	usa una naturaleza que mantenga o reduzca la Defensa.
+Reinicie até Icicle Spear acertar pelo menos 4 vezes.	Reset until Icicle Spear hits at least four times.	Reinicia hasta que Icicle Spear golpee al menos cuatro veces.
+EP = Earth Power · Toed = Politoed · Peli = Pelipper	EP = Earth Power · Toed = Politoed · Peli = Pelipper	TV = Earth Power · Toed = Politoed · Peli = Pelipper
+O Slowbro de P2 precisa ser mais lento que o de P1.	P2's Slowbro must be slower than P1's.	El Slowbro de J2 debe ser más lento que el de J1.
+Ampliar o mapa do caminho até a sala do Heatran	Enlarge the map to Heatran's room	Ampliar el mapa del camino a la sala de Heatran
+Exemplos de IVs e EVs para ajustar a Velocidade	Example IVs and EVs for adjusting Speed	Ejemplos de IV y EV para ajustar la Velocidad
+IVs baixos, de preferência 0 nos seis atributos	Low IVs, preferably 0 in all six stats	IV bajos, preferiblemente 0 en los seis atributos
+os IVs indicados como 25 podem ser 20 ou mais.	IVs listed as 25 can be 20 or higher.	los IV indicados como 25 pueden ser de 20 o más.
+Reinicie se um Skarmory cair antes de atacar.	Reset if a Skarmory faints before attacking.	Reinicia si un Skarmory cae antes de atacar.
+Reinicie se algum Staraptor for nocauteado.	Reset if any Staraptor faints.	Reinicia si cae debilitado algún Staraptor.
+Reinicie se Meloetta nocautear Reuniclus.	Reset if Meloetta knocks out Reuniclus.	Reinicia si Meloetta debilita a Reuniclus.
+Meloetta deve priorizar o Slowbro de P4.	Meloetta should prioritize P4's Slowbro.	Meloetta debe priorizar al Slowbro de J4.
+Ampliar o mapa do caminho até Terrakion	Enlarge the map to Terrakion	Ampliar el mapa del camino a Terrakion
+Reinicie se Escavalier for nocauteado.	Reset if Escavalier faints.	Reinicia si cae debilitado Escavalier.
+Informações importantes por jogador	Important information by player	Información importante por jugador
+ensine Lucky Chant como egg move.	teach Lucky Chant as an egg move.	enséñale Lucky Chant como movimiento huevo.
+Divisão de times · Raids PokeMMO	Team assignments · PokeMMO Raids	Reparto de equipos · Incursiones PokeMMO
+Lonely: 31 Atk / menos de 27 Def	Lonely: 31 Atk / less than 27 Def	Lonely: 31 Atq. / menos de 27 Def.
+Exemplos de ajuste de Velocidade	Speed adjustment examples	Ejemplos de ajustes de Velocidad
+Estimativas de dano dos Slowbro	Slowbro damage estimates	Estimaciones de daño de los Slowbro
+use exatamente 20 de Def. Esp.	use exactly 20 Special Defense IVs.	usa exactamente 20 IV de Defensa Especial.
+Brick Break com Jaboca Berry	Brick Break with Jaboca Berry	Brick Break con Jaboca Berry
+Reflect com Jaboca Berry	Reflect with Jaboca Berry	Reflect con Jaboca Berry
+Assistir ao guia de iPhobos	Watch iPhobos's guide	Ver la guía de iPhobos
+Site feito por Azien - X em	Site by Azien - X,	Sitio creado por Azien - X en
+Toque no mapa para ampliar.	Tap the map to enlarge it.	Toca el mapa para ampliarlo.
+Entei no lugar de Arcanine	Entei as an Arcanine substitute	Entei como sustituto de Arcanine
+consulte a ficha do Entei	see the Entei build	consulta la ficha de Entei
+Psych Up em qualquer alvo	Psych Up on any target	Psych Up sobre cualquier objetivo
+Alternativa ao Arcanine:	Arcanine alternative:	Alternativa a Arcanine:
+Icicle Spear em Virizion	Icicle Spear on Virizion	Icicle Spear contra Virizion
+indica um valor livre.	marks a flexible value.	indica un valor libre.
+Instruções por jogador	Instructions by player	Instrucciones por jugador
+Lucky Chant (egg move)	Lucky Chant (egg move)	Lucky Chant (movimiento huevo)
+Raids PokeMMO · Início	PokeMMO Raids · Home	Incursiones PokeMMO · Inicio
+Caminho até Terrakion	Route to Terrakion	Camino a Terrakion
+Fechar lista de raids	Close raid list	Cerrar lista de incursiones
+Oblivious no Slowbro:	Oblivious on Slowbro:	Oblivious en Slowbro:
+Relaxed (obrigatória)	Relaxed (required)	Relaxed (obligatoria)
+Stantler (Trick Boss)	Stantler (Trick on the boss)	Stantler (Trick al jefe)
+Ver guias das raids ↓	View raid guides ↓	Ver guías de incursiones ↓
+Gliscor é nocauteado	Gliscor faints	Gliscor cae debilitado
+Psych Up em Meloetta	Psych Up on Meloetta	Psych Up sobre Meloetta
+Caminho até Heatran	Route to Heatran	Camino a Heatran
+Estimativas de dano	Damage estimates	Estimaciones de daño
+Musharna e Slowbro:	Musharna and Slowbro:	Musharna y Slowbro:
+Navegação principal	Main navigation	Navegación principal
+Ordem de Velocidade	Speed order	Orden de Velocidad
+Adamant ou Naughty	Adamant or Naughty	Adamant o Naughty
+Imagens da PokéAPI	Artwork from PokéAPI	Imágenes de PokéAPI
+Lightning Rod (HA)	Lightning Rod (HA)	Lightning Rod (HO)
+Adamant ou Lonely	Adamant or Lonely	Adamant o Lonely
+Adaptability (HA)	Adaptability (HA)	Adaptability (HO)
+Antes do turno 1:	Before turn 1:	Antes del turno 1:
+Dig (continuação)	Dig (continued)	Dig (continuación)
+Fling em Meloetta	Fling at Meloetta	Fling contra Meloetta
+Modest ou Adamant	Modest or Adamant	Modest o Adamant
+Quando reiniciar:	When to reset:	Cuándo reiniciar:
+Tickle (egg move)	Tickle (egg move)	Tickle (movimiento huevo)
+Times por jogador	Teams by player	Equipos por jugador
+Trick em Chimecho	Trick on Chimecho	Trick sobre Chimecho
+Brave ou Adamant	Brave or Adamant	Brave o Adamant
+Divisão de times	Team assignments	Reparto de equipos
+Escolha uma raid	Choose a raid	Elige una incursión
+Navegação rápida	Quick navigation	Navegación rápida
+Times de P1 a P4	Teams from P1 to P4	Equipos de J1 a J4
+Bold ou Relaxed	Bold or Relaxed	Bold o Relaxed
+Calm ou Careful	Calm or Careful	Calm o Careful
+Relaxed ou Bold	Relaxed or Bold	Relaxed o Bold
+Guias de raids	Raid guides	Guías de incursiones
+IV de At. Esp.	Sp. Atk IV	IV de At. Esp.
+Jolly ou Hasty	Jolly or Hasty	Jolly o Hasty
+Jolly ou Timid	Jolly or Timid	Jolly o Timid
+Neutra ou Mild	Neutral or Mild	Neutra o Mild
+Psych Up no P2	Psych Up on P2	Psych Up sobre J2
+Psych Up no P3	Psych Up on P3	Psych Up sobre J3
+Timid ou Hasty	Timid or Hasty	Timid o Hasty
+Alternar tema	Toggle theme	Cambiar tema
+Escolher raid	Choose a raid	Elegir incursión
+Guia original	Original guide	Guía original
+Raids PokeMMO	PokeMMO Raids	Incursiones PokeMMO
+Turno a turno	Turn by turn	Turno a turno
+Flygon Defog	Flygon: Defog	Flygon: Defog
+Hydreigon EP	Hydreigon EP	Hydreigon TV
+Jynx (fêmea)	Jynx (female)	Jynx (hembra)
+Como chegar	How to get there	Cómo llegar
+Fechar mapa	Close map	Cerrar mapa
+Nas fichas,	In the builds,	En las fichas,
+Por jogador	By player	Por jugador
+Composição	Lineup	Composición
+EVs de Spe	Speed EVs	EV de Velocidad
+Habilidade	Ability	Habilidad
+Velocidade	Speed	Velocidad
+IV de Spe	Speed IV	IV de Velocidad
+Spe final	Final Speed	Velocidad final
+Natureza	Nature	Naturaleza
+Player X	Player X	Jugador X
+Player Y	Player Y	Jugador Y
+Qualquer	Any	Cualquiera
+Jogador	Player	Jugador
+Golpes	Moves	Movimientos
+Início	Home	Inicio
+Neutra	Neutral	Neutra
+Turnos	Turns	Turnos
+Bônus	Boost	Aumento
+Raids	Raids	Incursiones
+Speed	Speed	Velocidad
+Stats	Stats	Estadísticas
+Times	Teams	Equipos
+Turno	Turn	Turno
+Item	Item	Objeto
+Raid	Raid	Incursión
+ou	or	o
+PS	HP	PS

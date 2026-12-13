@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#151e19">
+  <title>Team assignments · PokeMMO Raids</title>
+  <script src="site.js?v=4"></script>
+  <link rel="stylesheet" href="styles.css?v=4">
+  <link rel="alternate" hreflang="pt-BR" href="divisao.html">
+  <link rel="alternate" hreflang="en" href="divisao.en.html">
+  <link rel="alternate" hreflang="es" href="divisao.es.html">
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.en.html">PokeMMO Raids</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.en.html">Home</a>
+        <a href="terrakion.en.html">Terrakion</a>
+        <a href="virizion.en.html">Virizion</a>
+        <a href="cobalion.en.html">Cobalion</a>
+        <a href="cresselia.en.html">Cresselia</a>
+        <a href="meloetta.en.html">Meloetta</a>
+        <a href="heatran.en.html">Heatran</a>
+      </nav>
+      <div class="header-controls">
+        <label class="language-control" for="site-language"><span>Language</span><select id="site-language"><option value="pt">Portuguese</option><option value="en" selected>English</option><option value="es">Spanish</option></select></label>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle theme"><span aria-hidden="true">☀</span></button>
+      </div>
+    </div>
+  </header>
+  <main class="shell">
+    <h1 id="divisao">Team assignments</h1>
+    <p class="page-intro">Check who takes each slot, then select the raid name to open its guide.</p>
+    <div class="assignment-key"><span class="tag player-x">Player X</span><span class="tag player-y">Player Y</span></div>
+    <table class="assignments" aria-labelledby="divisao">
+      <thead>
+        <tr><th scope="col">Raid</th><th scope="col">P1</th><th scope="col">P2</th><th scope="col">P3</th><th scope="col">P4</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row"><a href="terrakion.en.html">Terrakion</a></th><td><abbr class="tag player-x" title="Player X">X</abbr></td><td><abbr class="tag player-x" title="Player X">X</abbr></td><td><abbr class="tag player-y" title="Player Y">Y</abbr></td><td><abbr class="tag player-y" title="Player Y">Y</abbr></td></tr>
+        <tr><th scope="row"><a href="virizion.en.html">Virizion</a></th><td><abbr class="tag player-y" title="Player Y">Y</abbr></td><td><abbr class="tag player-x" title="Player X">X</abbr></td><td><abbr class="tag player-y" title="Player Y">Y</abbr></td><td><abbr class="tag player-x" title="Player X">X</abbr></td></tr>
+        <tr><th scope="row"><a href="cobalion.en.html">Cobalion</a></th><td><abbr class="tag player-y" title="Player Y">Y</abbr></td><td><abbr class="tag player-y" title="Player Y">Y</abbr></td><td><abbr class="tag player-x" title="Player X">X</abbr></td><td><abbr class="tag player-x" title="Player X">X</abbr></td></tr>
+        <tr><th scope="row"><a href="cresselia.en.html">Cresselia</a></th><td><abbr class="tag player-y" title="Player Y">Y</abbr></td><td><abbr class="tag player-x" title="Player X">X</abbr></td><td><abbr class="tag player-y" title="Player Y">Y</abbr></td><td><abbr class="tag player-x" title="Player X">X</abbr></td></tr>
+        <tr><th scope="row"><a href="meloetta.en.html">Meloetta</a></th><td><abbr class="tag player-x" title="Player X">X</abbr></td><td><abbr class="tag player-x" title="Player X">X</abbr></td><td><abbr class="tag player-y" title="Player Y">Y</abbr></td><td><abbr class="tag player-y" title="Player Y">Y</abbr></td></tr>
+        <tr><th scope="row"><a href="heatran.en.html">Heatran</a></th><td><abbr class="tag player-y" title="Player Y">Y</abbr></td><td><abbr class="tag player-y" title="Player Y">Y</abbr></td><td><abbr class="tag player-x" title="Player X">X</abbr></td><td><abbr class="tag player-x" title="Player X">X</abbr></td></tr>
+      </tbody>
+    </table>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a href="divisao.en.html" aria-current="page">Team assignments</a>
+      <a href="https://github.com/PokeAPI/sprites" target="_blank" rel="noopener">Artwork from PokéAPI</a>
+    </div>
+    <p class="shell footer-credit">Site by Azien - X, <time datetime="2026-12">12/2026</time></p>
+  </footer>
+  <nav class="app-nav" aria-label="Quick navigation">
+    <a href="index.en.html"><span class="app-nav-icon" aria-hidden="true">⌂</span>Home</a>
+    <a href="index.en.html#raids" data-raid-menu aria-controls="raid-sheet" aria-haspopup="dialog"><span class="app-nav-icon" aria-hidden="true">▦</span>Raids</a>
+  </nav>
+  <dialog id="raid-sheet" class="raid-sheet" aria-labelledby="raid-sheet-title">
+    <div class="sheet-heading"><h2 id="raid-sheet-title">Choose a raid</h2><form method="dialog"><button aria-label="Close raid list" autofocus>×</button></form></div>
+    <nav class="sheet-links" aria-label="Raid guides">
+        <a href="terrakion.en.html">Terrakion</a>
+        <a href="virizion.en.html">Virizion</a>
+        <a href="cobalion.en.html">Cobalion</a>
+        <a href="cresselia.en.html">Cresselia</a>
+        <a href="meloetta.en.html">Meloetta</a>
+        <a href="heatran.en.html">Heatran</a>
+    </nav>
+  </dialog>
+</body>
+</html>

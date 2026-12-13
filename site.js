@@ -1,7 +1,43 @@
 const themeKey = "raids-pokemmo-theme";
+const languageKey = "raids-pokemmo-language";
+const supportedLanguages = ["pt", "en", "es"];
 const lightPreference = window.matchMedia("(prefers-color-scheme: light)");
 const themes = ["system", "light", "dark"];
 const root = document.documentElement;
+const language = root.lang.split("-")[0];
+const themeLabels = {
+  pt: ["Ativar tema claro", "Ativar tema escuro"],
+  en: ["Switch to light theme", "Switch to dark theme"],
+  es: ["Activar tema claro", "Activar tema oscuro"]
+};
+
+function preferredLanguage() {
+  try {
+    const saved = localStorage.getItem(languageKey);
+    if (supportedLanguages.includes(saved)) return saved;
+  } catch {
+    // Follow the browser language when preferences cannot be saved.
+  }
+  return (navigator.languages ?? [navigator.language])
+    .map(locale => locale.toLowerCase().split("-")[0])
+    .find(code => supportedLanguages.includes(code)) ?? "pt";
+}
+
+function languageDestination(code) {
+  const destination = new URL(location.href);
+  const path = destination.pathname.split("/");
+  const page = (path.pop() || "index.html").replace(/\.(?:(?:en|es)\.)?html$/, "");
+  path.push(page + (code === "pt" ? "" : "." + code) + ".html");
+  destination.pathname = path.join("/");
+  destination.searchParams.delete("lang");
+  return destination;
+}
+
+const browserLanguage = preferredLanguage();
+const portugueseOverride = new URLSearchParams(location.search).get("lang") === "pt";
+if (language === "pt" && browserLanguage !== "pt" && !portugueseOverride) {
+  location.replace(languageDestination(browserLanguage));
+}
 
 function storedTheme() {
   try {
@@ -20,7 +56,7 @@ function applyTheme() {
   document.querySelector('meta[name="theme-color"]').content = resolved === "light" ? "#fcfff9" : "#151e19";
   const button = document.getElementById("theme-toggle");
   if (button) {
-    const action = resolved === "light" ? "Ativar tema escuro" : "Ativar tema claro";
+    const action = themeLabels[language][resolved === "light" ? 1 : 0];
     button.setAttribute("aria-label", action);
     button.title = action;
     button.firstElementChild.textContent = resolved === "light" ? "☾" : "☀";
@@ -31,6 +67,27 @@ applyTheme();
 lightPreference.addEventListener("change", applyTheme);
 
 document.addEventListener("DOMContentLoaded", () => {
+  const languageSelect = document.getElementById("site-language");
+  languageSelect.addEventListener("change", () => {
+    const code = languageSelect.value;
+    if (code === language || !supportedLanguages.includes(code)) return;
+    const destination = languageDestination(code);
+    try {
+      localStorage.setItem(languageKey, code);
+    } catch {
+      if (code === "pt") destination.searchParams.set("lang", "pt");
+    }
+    location.assign(destination);
+  });
+  if (portugueseOverride) {
+    for (const link of document.querySelectorAll('a[href*=".html"]')) {
+      if (!/^[a-z]+\.html(?:#|$)/.test(link.getAttribute("href"))) continue;
+      const target = new URL(link.href);
+      target.searchParams.set("lang", "pt");
+      link.href = target;
+    }
+  }
+
   const themeButton = document.getElementById("theme-toggle");
   applyTheme();
   themeButton.addEventListener("click", () => {

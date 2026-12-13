@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#151e19">
+  <title>Terrakion · Incursiones PokeMMO</title>
+  <script src="site.js?v=4"></script>
+  <link rel="stylesheet" href="styles.css?v=4">
+  <script src="map-dialog.js" defer></script>
+  <link rel="alternate" hreflang="pt-BR" href="terrakion.html">
+  <link rel="alternate" hreflang="en" href="terrakion.en.html">
+  <link rel="alternate" hreflang="es" href="terrakion.es.html">
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.es.html">Incursiones PokeMMO</a>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="index.es.html">Inicio</a>
+        <a href="terrakion.es.html" aria-current="page">Terrakion</a>
+        <a href="virizion.es.html">Virizion</a>
+        <a href="cobalion.es.html">Cobalion</a>
+        <a href="cresselia.es.html">Cresselia</a>
+        <a href="meloetta.es.html">Meloetta</a>
+        <a href="heatran.es.html">Heatran</a>
+      </nav>
+      <div class="header-controls">
+        <label class="language-control" for="site-language"><span>Idioma</span><select id="site-language"><option value="pt">Portugués</option><option value="en">Inglés</option><option value="es" selected>Español</option></select></label>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Cambiar tema"><span aria-hidden="true">☀</span></button>
+      </div>
+    </div>
+  </header>
+  <main class="shell">
+    <h1>Terrakion</h1>
+    <nav class="raid-jump" aria-label="Secciones de la guía de Terrakion">
+      <a href="#turnos">Turno a turno</a>
+      <a href="#caminho">Cómo llegar</a>
+      <a href="#times">Equipos por jugador</a>
+    </nav>
+
+    <section aria-labelledby="turnos">
+      <h2 id="turnos">Turno a turno</h2>
+      <p class="reset-note"><strong>Cuándo reiniciar:</strong> el aviso de furia debe aparecer en el turno 5 para que Último Lugar coincida con el ataque en el turno 6. Si no coinciden, reinicia la incursión y revisa las estadísticas de tus Pokémon.</p>
+      <table class="turn-table" aria-labelledby="turnos">
+        <thead>
+          <tr><th scope="col">Turno</th><th scope="col">J1</th><th scope="col">J2</th><th scope="col">J3</th><th scope="col">J4</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">1</th><td>Gyarados (Reflejo)</td><td>Stantler (Truco al jefe)</td><td>Exeggutor (Conjuro)</td><td>Pelipper (Viento Afín)</td></tr>
+          <tr><th scope="row">2</th><td>Suicune (Hidrobomba)</td><td>Suicune (Hidrobomba)</td><td>Gravedad</td><td>Tangrowth (Bomba Ácida)</td></tr>
+          <tr><th scope="row">3</th><td>Hidrobomba</td><td>Hidrobomba</td><td>Lluevehojas</td><td>Hierba Lazo</td></tr>
+          <tr><th scope="row">4</th><td>Hidrobomba</td><td>Cofagrigus (Espacio Raro)</td><td>Conkeldurr (Patada Baja)</td><td>Lluevehojas</td></tr>
+          <tr><th scope="row">5</th><td>Ferrothorn (Giro Bola)</td><td>Tinieblas</td><td>Patada Baja</td><td>Sableye (Cosquillas)</td></tr>
+          <tr><th scope="row">6</th><td>Giro Bola</td><td>Fuego Fatuo</td><td>Patada Baja</td><td>Último Lugar</td></tr>
+          <tr><th scope="row">7</th><td>Torterra (Cosquillas)</td><td>Conkeldurr (Patada Baja)</td><td>Staraptor (Pájaro Osado)</td><td>Gallade (Psicocorte)</td></tr>
+          <tr><th scope="row">8</th><td>Cosquillas</td><td>Patada Baja</td><td>Excadrill (Terremoto)</td><td>Excadrill (Terremoto)</td></tr>
+          <tr><th scope="row">9</th><td>Mazazo</td><td>Patada Baja</td><td>Medicham (Patada Baja)</td><td>Crobat (Viento Afín)</td></tr>
+          <tr><th scope="row">10</th><td>Gallade (Psicocorte)</td><td>Excadrill (Terremoto)</td><td>Alakazam (Psicocarga)</td><td>—</td></tr>
+          <tr><th scope="row">11</th><td>Excadrill (Terremoto)</td><td>Alakazam (Psicocarga)</td><td>—</td><td>—</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section aria-labelledby="caminho">
+      <h2 id="caminho">Cómo llegar</h2>
+      <p>La incursión está en Calle Victoria, en Teselia. Sigue la ruta roja en los tres paneles del mapa, de izquierda a derecha.</p>
+      <figure class="route-map">
+        <a href="assets/terrakion-caminho.png" class="victory-road-map" data-map-dialog aria-haspopup="dialog" aria-controls="map-dialog" aria-label="Ampliar el mapa del camino a Terrakion">
+          <img src="assets/terrakion-caminho.png" alt="Tres tramos de Calle Victoria, con la ruta marcada en rojo." width="529" height="149" loading="lazy">
+        </a>
+        <figcaption>Toca el mapa para ampliarlo.</figcaption>
+      </figure>
+    </section>
+
+    <section aria-label="Guía original">
+      <a class="guide-link" href="https://docs.google.com/document/u/0/d/1dVKjIl5pzr0uo0stVEatsLL5Gesbd2mfgLy_W446D1A/mobilebasic?pli=1" target="_blank" rel="noopener">Abrir la guía original de Terrakion</a>
+    </section>
+
+    <section aria-labelledby="times">
+      <h2 id="times">Equipos por jugador</h2>
+      <p class="table-note">PS = puntos de salud · Atq. = Ataque · Def. = Defensa · At. Esp. = Ataque Especial · Def. Esp. = Defensa Especial · Vel. = Velocidad</p>
+      <p class="table-note">El guion marca un requisito sin especificar. Los IV y EV que no aparecen quedan a elección.</p>
+      <nav class="team-picker" aria-label="Equipos de J1 a J4">
+        <a href="#time-p1">J1</a>
+        <a href="#time-p2">J2</a>
+        <a href="#time-p3">J3</a>
+        <a href="#time-p4">J4</a>
+      </nav>
+      <details class="team-player" id="time-p1" open>
+        <summary>J1</summary>
+        <div class="team-builds">
+          <article class="team-build">
+            <div class="pokemon-portrait"><img src="assets/pokemon/gyarados.png" alt="" width="475" height="475" loading="lazy" decoding="async"></div>
+            <div class="pokemon-data">
+              <h3>Gyarados</h3>
+              <dl>
+                <dt>Objeto</dt><dd>Refleluz</dd>
+                <dt>Habilidad</dt><dd>Intimidación</dd>
+                <dt>Naturaleza</dt><dd>Agitada</dd>
+                <dt>IV</dt><dd>31 PS / 31 Def.</dd>
+                <dt>EV</dt><dd>252 PS / 252 Def. / 0 Vel.</dd>
+                <dt>Movimientos</dt><dd class="moves-list"><span class="move-pill">Reflejo</span></dd>
+              </dl>
+            </div>
+          </article>
+          <article class="team-build">
+            <div class="pokemon-portrait"><img src="assets/pokemon/suicune.png" alt="" width="475" height="475" loading="lazy" decoding="async"></div>
+            <div class="pokemon-data">
+              <h3>Suicune</h3>
+              <dl>
+                <dt>Objeto</dt><dd>Gafas Elección</dd>
+                <dt>Habilidad</dt><dd>Presión</dd>
+                <dt>Naturaleza</dt><dd>Plácida</dd>
+                <dt>IV</dt><dd>31 PS / 31 Def. / 31 At. Esp. / 0 Vel.</dd>
+                <dt>EV</dt><dd>6 PS / 212 Def. / 252 At. Esp. / 4 Vel.</dd>
+                <dt>Movimientos</dt><dd class="moves-list"><span class="move-pill">Hidrobomba</span></dd>
+              </dl>
+            </div>
+          </article>
+          <article class="team-build">
+            <div class="pokemon-portrait"><img src="assets/pokemon/ferrothorn.png" alt="" width="475" height="475" loading="lazy" decoding="async"></div>
+            <div class="pokemon-data">
+              <h3>Ferrothorn</h3>
+              <dl>
+                <dt>Objeto</dt><dd>Cinta Elección</dd>
+                <dt>Habilidad</dt><dd>Punta Acero</dd>
+                <dt>Naturaleza</dt><dd>Plácida</dd>
+                <dt>IV</dt><dd>31 PS / 31 Atq. / 31 Def. / 0 Vel.</dd>
+                <dt>EV</dt><dd>172 PS / 86 Atq. / 252 Def.</dd>
+                <dt>Movimientos</dt><dd class="moves-list"><span class="move-pill">Giro Bola</span></dd>
+              </dl>
+            </div>
+          </article>
+          <article class="team-build">
+            <div class="pokemon-portrait"><img src="assets/pokemon/torterra.png" alt="" width="475" height="475" loading="lazy" decoding="async"></div>
+            <div class="pokemon-data">
+              <h3>Torterra</h3>
+              <dl>
+                <dt>Objeto</dt><dd>Baya Jaboca</dd>
+                <dt>Habilidad</dt><dd>Caparazón</dd>
+                <dt>Naturaleza</dt><dd>Firme</dd>
+                <dt>IV</dt><dd>31 PS / 31 Atq. / 31 Def. / 31 Vel.</dd>
+                <dt>EV</dt><dd>152 PS / 252 Def. / 48 Vel.</dd>
+                <dt>Movimientos</dt><dd class="moves-list"><span class="move-pill">Cosquillas (movimiento huevo)</span> <span class="move-pill">Mazazo</span></dd>
+              </dl>
+            </div>
+          </article>
+          <article class="team-build">
+            <div class="pokemon-portrait"><img src="assets/pokemon/gallade.png" alt="" width="475" height="475" loading="lazy" decoding="async"></div>
+            <div class="pokemon-data">
+              <h3>Gallade</h3>
+              <dl>
+                <dt>Objeto</dt><dd>Gema Psíquica</dd>
+                <dt>Habilidad</dt><dd>Cortante</dd>
+                <dt>Naturaleza</dt><dd>Firme o Pícara</dd>
+                <dt>IV</dt><dd>31 Atq. / 31 Vel.</dd>
+                <dt>EV</dt><dd>252 Atq. / 252 Vel.</dd>
+                <dt>Movimientos</dt><dd class="moves-list"><span class="move-pill">Psicocorte</span></dd>
+              </dl>
+            </div>
+          </article>
+          <article class="team-build">
+            <div class="pokemon-portrait"><img src="assets/pokemon/excadrill.png" alt="" width="475" height="475" loading="lazy" decoding="async"></div>
+            <div class="pokemon-data">
+              <h3>Excadrill</h3>
+              <dl>
+                <dt>Objeto</dt><dd>Gema Tierra</dd>
+                <dt>Habilidad</dt><dd>Poder Arena</dd>
+                <dt>Naturaleza</dt><dd>Firme</dd>
+                <dt>IV</dt><dd>31 Atq. / 31 Vel.</dd>
+                <dt>EV</dt><dd>6 PS / 252 Atq. / 252 Vel.</dd>
+                <dt>Movimientos</dt><dd class="moves-list"><span class="move-pill">Terremoto</span></dd>
+              </dl>
+            </div>
+          </article>
+        </div>
+      </details>
+      <details class="team-player" id="time-p2">
+        <summary>J2</summary>
+        <div class="team-builds">
+          <article class="team-build">
+            <div class="pokemon-portrait"><img src="assets/pokemon/stantler.png" alt="" width="475" height="475" loading="lazy" decoding="async"></div>
+            <div class="pokemon-data">
+              <h3>Stantler</h3>
+              <dl>
+                <dt>Objeto</dt><dd>Llamasfera</dd>
+                <dt>Habilidad</dt><dd>Intimidación</dd>
+                <dt>Naturaleza</dt><dd>Cualquiera</dd>
+                <dt>IV</dt><dd>IV bajos, preferiblemente 0 en los seis atributos</dd>
+                <dt>EV</dt><dd>-</dd>
+                <dt>Movimientos</dt><dd class="moves-list"><span class="move-pill">Truco</span></dd>
+              </dl>
+            </div>
+          </article>
+          <article class="team-build">
+            <div class="pokemon-portrait"><img src="assets/pokemon/suicune.png" alt="" width="475" height="475" loading="lazy" decoding="async"></div>
+            <div class="pokemon-data">
+              <h3>Suicune</h3>
+              <dl>
+                <dt>Objeto</dt><dd>Baya Jaboca</dd>
+                <dt>Habilidad</dt><dd>Presión</dd>
+                <dt>Naturaleza</dt><dd>Mansa</dd>
+                <dt>IV</dt><dd>0 PS / 31 Def. / 31 At. Esp. / 0 Vel.</dd>
+                <dt>EV</dt><dd>88 Def. / 252 At. Esp. / 0 Vel.</dd>
+                <dt>Movimientos</dt><dd class="moves-list"><span class="move-pill">Hidrobomba</span></dd>
+              </dl>
+            </div>
+          </article>
+          <article class="team-build">
+            <div class="pokemon-portrait"><img src="assets/pokemon/cofagrigus.png" alt="" width="475" height="475" loading="lazy" decoding="async"></div>
+            <div class="pokemon-data">
+              <h3>Cofagrigus</h3>
+              <dl>
+                <dt>Objeto</dt><dd>Gafa Protectora</dd>
+                <dt>Habilidad</dt><dd>Momia</dd>
+                <dt>Naturaleza</dt><dd>Plácida</dd>
+                <dt>IV</dt><dd>31 PS / 31 Def.</dd>
+                <dt>EV</dt><dd>252 PS / 252 Def.</dd>
+                <dt>Movimientos</dt><dd class="moves-list"><span class="move-pill">Espacio Raro</span> <span class="move-pill">Tinieblas</span> <span class="move-pill">Fuego Fatuo</span></dd>
+              </dl>
+            </div>
+          </article>
+          <article class="team-build">
+            <div class="pokemon-portrait"><img src="assets/pokemon/conkeldurr.png" alt="" width="475" height="475" loading="lazy" decoding="async"></div>
+            <div class="pokemon-data">
+              <h3>Conkeldurr</h3>
+              <dl>
+                <dt>Objeto</dt><dd>Baya Higog</dd>
+                <dt>Habilidad</dt><dd>Agallas</dd>
+                <dt>Naturaleza</dt><dd>Firme</dd>
+                <dt>IV</dt><dd>31 PS / 31 Atq. / 31 Def. / 31 Vel.</dd>
+                <dt>EV</dt><dd>134 PS / 244 Def. / 132 Vel.</dd>
+                <dt>Movimientos</dt><dd class="moves-list"><span class="move-pill">Patada Baja</span></dd>
+              </dl>
+            </div>
+          </article>
+          <article class="team-build">
+            <div class="pokemon-portrait"><img src="assets/pokemon/excadrill.png" alt="" width="475" height="475" loading="lazy" decoding="async"></div>
+            <div class="pokemon-data">
+              <h3>Excadrill</h3>
+              <dl>
+                <dt>Objeto</dt><dd>Cinta Elección</dd>
+                <dt>Habilidad</dt><dd>Poder Arena</dd>
+                <dt>Naturaleza</dt><dd>Firme</dd>
+                <dt>IV</dt><dd>31 Atq. / 31 Vel.</dd>
+                <dt>EV</dt><dd>6 PS / 252 Atq. / 252 Vel.</dd>
+                <dt>Movimientos</dt><dd class="moves-list"><span class="move-pill">Terremoto</span></dd>
+              </dl>
+            </div>
+          </article>
+          <article class="team-build">
+            <div class="pokemon-portrait"><img src="assets/pokemon/alakazam.png" alt="" width="475" height="475" loading="lazy" decoding="async"></div>
+            <div class="pokemon-data">
+              <h3>Alakazam</h3>
+              <dl>
+                <dt>Objeto</dt><dd>Casco Dentado</dd>
+                <dt>Habilidad</dt><dd>Fuerza Mental</dd>
+                <dt>Naturaleza</dt><dd>Modesta</dd>
+                <dt>IV</dt><dd>31 At. Esp. / 31 Vel.</dd>
+                <dt>EV</dt><dd>6 PS / 252 Def. / 252 At. Esp.</dd>
+                <dt>Movimientos</dt><dd class="moves-list"><span class="move-pill">Psicocarga</span></dd>
+              </dl>
+            </div>
+          </article>
+        </div>
+      </details>
+      <details class="team-player" id="time-p3">
+        <summary>J3</summary>
+        <div class="team-builds">
+          <article class="team-build">
+            <div class="pokemon-portrait"><img src="assets/pokemon/exeggutor.png" alt="" width="475" height="475" loading="lazy" decoding="async"></div>
+            <div class="pokemon-data">
+              <h3>Exeggutor</h3>
+              <dl>
+                <dt>Objeto</dt><dd>Casco Dentado</dd>
+                <dt>Habilidad</dt><dd>Clorofila</dd>
+                <dt>Naturaleza</dt><dd>Miedosa</dd>
+                <dt>IV</dt><dd>31 PS / 31 Def. / 31 At. Esp. / 31 Vel.</dd>
+                <dt>EV</dt><dd>68 Def. / 252 At. Esp. / 112 Vel.</dd>
+                <dt>Movimientos</dt><dd class="moves-list"><span class="move-pill">Conjuro (movimiento huevo)</span> <span class="move-pill">Gravedad</span> <span class="move-pill">Lluevehojas</span></dd>
+              </dl>
+            </div>
+          </article>
+          <article class="team-build">
+            <div class="pokemon-portrait"><img src="assets/pokemon/conkeldurr.png" alt="" width="475" height="475" loading="lazy" decoding="async"></div>
+            <div class="pokemon-data">
+              <h3>Conkeldurr</h3>
+              <dl>
+                <dt>Objeto</dt><dd>Cinta Elección</dd>
+                <dt>Habilidad</dt><dd>Agallas</dd>
+                <dt>Naturaleza</dt><dd>Firme</dd>
+                <dt>IV</dt><dd>31 PS / 31 Atq. / 31 Def.</dd>
+                <dt>EV</dt><dd>100 PS / 158 Atq. / 252 Def.</dd>
+                <dt>Movimientos</dt><dd class="moves-list"><span class="move-pill">Patada Baja</span></dd>
+              </dl>
+            </div>
+          </article>
+          <article class="team-build">
+            <div class="pokemon-portrait"><img src="assets/pokemon/staraptor.png" alt="" width="475" height="475" loading="lazy" decoding="async"></div>
+            <div class="pokemon-data">
+              <h3>Staraptor</h3>
+              <dl>
+                <dt>Objeto</dt><dd>Gema Voladora</dd>
+                <dt>Habilidad</dt><dd>Audaz</dd>
+                <dt>Naturaleza</dt><dd>Firme</dd>
+                <dt>IV</dt><dd>31 Atq.</dd>
+                <dt>EV</dt><dd>252 Atq.</dd>
+                <dt>Movimientos</dt><dd class="moves-list"><span class="move-pill">Pájaro Osado</span></dd>
+              </dl>
+            </div>
+          </article>
+          <article class="team-build">
+            <div class="pokemon-portrait"><img src="assets/pokemon/excadrill.png" alt="" width="475" height="475" loading="lazy" decoding="async"></div>
+            <div class="pokemon-data">
+              <h3>Excadrill</h3>
+              <dl>
+                <dt>Objeto</dt><dd>Gema Tierra</dd>
+                <dt>Habilidad</dt><dd>Poder Arena</dd>
+                <dt>Naturaleza</dt><dd>Firme</dd>
+                <dt>IV</dt><dd>31 Atq.</dd>
+                <dt>EV</dt><dd>252 Atq. / 252 Vel.</dd>
+                <dt>Movimientos</dt><dd class="moves-list"><span class="move-pill">Terremoto</span></dd>
+              </dl>
+            </div>
+          </article>
+          <article class="team-build">
+            <div class="pokemon-portrait"><img src="assets/pokemon/medicham.png" alt="" width="475" height="475" loading="lazy" decoding="async"></div>
+            <div class="pokemon-data">
+              <h3>Medicham</h3>
+              <dl>
+                <dt>Objeto</dt><dd>Gema Lucha</dd>
+                <dt>Habilidad</dt><dd>Energía Pura</dd>
+                <dt>Naturaleza</dt><dd>Firme</dd>
+                <dt>IV</dt><dd>31 Atq.</dd>
+                <dt>EV</dt><dd>252 Atq. / 252 Vel.</dd>
+                <dt>Movimientos</dt><dd class="moves-list"><span class="move-pill">Patada Baja</span></dd>
+              </dl>
+            </div>
+          </article>
+          <article class="team-build">
+            <div class="pokemon-portrait"><img src="assets/pokemon/alakazam.png" alt="" width="475" height="475" loading="lazy" decoding="async"></div>
+            <div class="pokemon-data">
+              <h3>Alakazam</h3>
+              <dl>
+                <dt>Objeto</dt><dd>Baya Jaboca</dd>
+                <dt>Habilidad</dt><dd>Fuerza Mental</dd>
+                <dt>Naturaleza</dt><dd>Modesta</dd>
+                <dt>IV</dt><dd>31 At. Esp. / 31 Vel.</dd>
+                <dt>EV</dt><dd>6 PS / 252 Def. / 252 At. Esp.</dd>
+                <dt>Movimientos</dt><dd class="moves-list"><span class="move-pill">Psicocarga</span></dd>
+              </dl>
+            </div>
+          </article>
+        </div>
+      </details>
+      <details class="team-player" id="time-p4">
+        <summary>J4</summary>
+        <div class="team-builds">
+          <article class="team-build">
+            <div class="pokemon-portrait"><img src="assets/pokemon/pelipper.png" alt="" width="475" height="475" loading="lazy" decoding="async"></div>
+            <div class="pokemon-data">
+              <h3>Pelipper</h3>
+              <dl>
+                <dt>Objeto</dt><dd>Pañuelo Elección</dd>
+                <dt>Habilidad</dt><dd>Llovizna</dd>
+                <dt>Naturaleza</dt><dd>Fuerte</dd>
+                <dt>IV</dt><dd>13+ Vel.</dd>
+                <dt>EV</dt><dd>252 Vel.</dd>
+                <dt>Movimientos</dt><dd class="moves-list"><span class="move-pill">Viento Afín</span></dd>
+              </dl>
+            </div>
+          </article>
+          <article class="team-build">
+            <div class="pokemon-portrait"><img src="assets/pokemon/tangrowth.png" alt="" width="475" height="475" loading="lazy" decoding="async"></div>
+            <div class="pokemon-data">
+              <h3>Tangrowth</h3>
+              <dl>
+                <dt>Objeto</dt><dd>Semilla Milagro</dd>
+                <dt>Habilidad</dt><dd>Clorofila</dd>
+                <dt>Naturaleza</dt><dd>Modesta</dd>
+                <dt>IV</dt><dd>31 PS / 31 Def. / 31 At. Esp. / 31 Vel.</dd>
+                <dt>EV</dt><dd>132 PS / 28 Def. / 252 At. Esp. / 98 Vel.</dd>
+                <dt>Movimientos</dt><dd class="moves-list"><span class="move-pill">Bomba Ácida</span> <span class="move-pill">Hierba Lazo</span> <span class="move-pill">Lluevehojas</span></dd>
+              </dl>
+            </div>
+          </article>
+          <article class="team-build">
+            <div class="pokemon-portrait"><img src="assets/pokemon/sableye.png" alt="" width="475" height="475" loading="lazy" decoding="async"></div>
+            <div class="pokemon-data">
+              <h3>Sableye</h3>
+              <dl>
+                <dt>Objeto</dt><dd>Baya Jaboca</dd>
+                <dt>Habilidad</dt><dd>Bromista</dd>
+                <dt>Naturaleza</dt><dd>Agitada</dd>
+                <dt>IV</dt><dd>31 PS / 31 Def.</dd>
+                <dt>EV</dt><dd>252 PS / 252 Def.</dd>
+                <dt>Movimientos</dt><dd class="moves-list"><span class="move-pill">Cosquillas</span> <span class="move-pill">Último Lugar</span></dd>
+              </dl>
+            </div>
+          </article>
+          <article class="team-build">
+            <div class="pokemon-portrait"><img src="assets/pokemon/gallade.png" alt="" width="475" height="475" loading="lazy" decoding="async"></div>
+            <div class="pokemon-data">
+              <h3>Gallade</h3>
+              <dl>
+                <dt>Objeto</dt><dd>Cinta Elección</dd>
+                <dt>Habilidad</dt><dd>Cortante</dd>
+                <dt>Naturaleza</dt><dd>Firme</dd>
+                <dt>IV</dt><dd>31 Atq. / 31 Vel.</dd>
+                <dt>EV</dt><dd>252 Atq. / 252 Vel.</dd>
+                <dt>Movimientos</dt><dd class="moves-list"><span class="move-pill">Psicocorte</span></dd>
+              </dl>
+            </div>
+          </article>
+          <article class="team-build">
+            <div class="pokemon-portrait"><img src="assets/pokemon/excadrill.png" alt="" width="475" height="475" loading="lazy" decoding="async"></div>
+            <div class="pokemon-data">
+              <h3>Excadrill</h3>
+              <dl>
+                <dt>Objeto</dt><dd>Gema Tierra</dd>
+                <dt>Habilidad</dt><dd>Poder Arena</dd>
+                <dt>Naturaleza</dt><dd>Firme</dd>
+                <dt>IV</dt><dd>31 Atq. / 31 Vel.</dd>
+                <dt>EV</dt><dd>252 Atq. / 252 Vel.</dd>
+                <dt>Movimientos</dt><dd class="moves-list"><span class="move-pill">Terremoto</span></dd>
+              </dl>
+            </div>
+          </article>
+          <article class="team-build">
+            <div class="pokemon-portrait"><img src="assets/pokemon/crobat.png" alt="" width="475" height="475" loading="lazy" decoding="async"></div>
+            <div class="pokemon-data">
+              <h3>Crobat</h3>
+              <dl>
+                <dt>Objeto</dt><dd>Casco Dentado</dd>
+                <dt>Habilidad</dt><dd>Fuerza Mental</dd>
+                <dt>Naturaleza</dt><dd>Alegre</dd>
+                <dt>IV</dt><dd>31 PS / 31 Def. / 31 Vel.</dd>
+                <dt>EV</dt><dd>252 PS / 252 Def.</dd>
+                <dt>Movimientos</dt><dd class="moves-list"><span class="move-pill">Viento Afín</span></dd>
+              </dl>
+            </div>
+          </article>
+        </div>
+      </details>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a href="divisao.es.html">Reparto de equipos</a>
+      <a href="https://github.com/PokeAPI/sprites" target="_blank" rel="noopener">Imágenes de PokéAPI</a>
+    </div>
+    <p class="shell footer-credit">Sitio creado por Azien - X en <time datetime="2026-12">12/2026</time></p>
+  </footer>
+  <nav class="app-nav" aria-label="Navegación rápida">
+    <a href="index.es.html"><span class="app-nav-icon" aria-hidden="true">⌂</span>Inicio</a>
+    <a href="index.es.html#raids" data-raid-menu aria-controls="raid-sheet" aria-haspopup="dialog" aria-current="true"><span class="app-nav-icon" aria-hidden="true">▦</span>Incursiones</a>
+    <a href="#turnos"><span class="app-nav-icon" aria-hidden="true">☷</span>Turnos</a>
+    <a href="#times"><span class="app-nav-icon" aria-hidden="true">♙</span>Equipos</a>
+  </nav>
+  <dialog id="raid-sheet" class="raid-sheet" aria-labelledby="raid-sheet-title">
+    <div class="sheet-heading"><h2 id="raid-sheet-title">Elegir incursión</h2><form method="dialog"><button aria-label="Cerrar lista de incursiones" autofocus>×</button></form></div>
+    <nav class="sheet-links" aria-label="Guías de incursiones">
+        <a href="terrakion.es.html" aria-current="page">Terrakion</a>
+        <a href="virizion.es.html">Virizion</a>
+        <a href="cobalion.es.html">Cobalion</a>
+        <a href="cresselia.es.html">Cresselia</a>
+        <a href="meloetta.es.html">Meloetta</a>
+        <a href="heatran.es.html">Heatran</a>
+    </nav>
+  </dialog>
+  <dialog id="map-dialog" class="map-dialog" aria-labelledby="map-title">
+    <div class="map-dialog-bar">
+      <h2 id="map-title">Camino a Terrakion</h2>
+      <form method="dialog"><button type="submit" aria-label="Cerrar mapa" autofocus>×</button></form>
+    </div>
+    <div class="victory-road-map">
+      <img src="assets/terrakion-caminho.png" alt="Tres tramos de Calle Victoria, con la ruta marcada en rojo." width="529" height="149" loading="lazy">
+    </div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#151e19">
+  <title>Incursiones PokeMMO · Inicio</title>
+  <script src="site.js?v=4"></script>
+  <link rel="stylesheet" href="styles.css?v=4">
+  <link rel="alternate" hreflang="pt-BR" href="index.html">
+  <link rel="alternate" hreflang="en" href="index.en.html">
+  <link rel="alternate" hreflang="es" href="index.es.html">
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.es.html">Incursiones PokeMMO</a>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="index.es.html" aria-current="page">Inicio</a>
+        <a href="terrakion.es.html">Terrakion</a>
+        <a href="virizion.es.html">Virizion</a>
+        <a href="cobalion.es.html">Cobalion</a>
+        <a href="cresselia.es.html">Cresselia</a>
+        <a href="meloetta.es.html">Meloetta</a>
+        <a href="heatran.es.html">Heatran</a>
+      </nav>
+      <div class="header-controls">
+        <label class="language-control" for="site-language"><span>Idioma</span><select id="site-language"><option value="pt">Portugués</option><option value="en">Inglés</option><option value="es" selected>Español</option></select></label>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Cambiar tema"><span aria-hidden="true">☀</span></button>
+      </div>
+    </div>
+  </header>
+  <main class="shell">
+    <div class="home-hero">
+      <h1>Incursiones PokeMMO</h1>
+      <p>Elige una incursión para consultar la estrategia turno a turno, los avisos de reinicio y las fichas de J1 a J4. Cada ficha incluye movimientos, objetos, habilidades, naturalezas, IV y EV.</p>
+      <a href="#raids">Ver guías de incursiones ↓</a>
+    </div>
+    <section aria-labelledby="raids">
+      <h2 id="raids">Elige una incursión</h2>
+      <div class="raid-catalog">
+        <a class="raid-preview" href="terrakion.es.html"><img src="assets/pokemon/terrakion.png" alt="" width="475" height="475" loading="lazy" decoding="async"><span>Terrakion</span><span aria-hidden="true">›</span></a>
+        <a class="raid-preview" href="virizion.es.html"><img src="assets/pokemon/virizion.png" alt="" width="475" height="475" loading="lazy" decoding="async"><span>Virizion</span><span aria-hidden="true">›</span></a>
+        <a class="raid-preview" href="cobalion.es.html"><img src="assets/pokemon/cobalion.png" alt="" width="475" height="475" loading="lazy" decoding="async"><span>Cobalion</span><span aria-hidden="true">›</span></a>
+        <a class="raid-preview" href="cresselia.es.html"><img src="assets/pokemon/cresselia.png" alt="" width="475" height="475" loading="lazy" decoding="async"><span>Cresselia</span><span aria-hidden="true">›</span></a>
+        <a class="raid-preview" href="meloetta.es.html"><img src="assets/pokemon/meloetta-aria.png" alt="" width="475" height="475" loading="lazy" decoding="async"><span>Meloetta</span><span aria-hidden="true">›</span></a>
+        <a class="raid-preview" href="heatran.es.html"><img src="assets/pokemon/heatran.png" alt="" width="475" height="475" loading="lazy" decoding="async"><span>Heatran</span><span aria-hidden="true">›</span></a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a href="divisao.es.html">Reparto de equipos</a>
+      <a href="https://github.com/PokeAPI/sprites" target="_blank" rel="noopener">Imágenes de PokéAPI</a>
+    </div>
+    <p class="shell footer-credit">Sitio creado por Azien - X en <time datetime="2026-12">12/2026</time></p>
+  </footer>
+  <nav class="app-nav" aria-label="Navegación rápida">
+    <a href="index.es.html" aria-current="page"><span class="app-nav-icon" aria-hidden="true">⌂</span>Inicio</a>
+    <a href="index.es.html#raids" data-raid-menu aria-controls="raid-sheet" aria-haspopup="dialog"><span class="app-nav-icon" aria-hidden="true">▦</span>Incursiones</a>
+  </nav>
+  <dialog id="raid-sheet" class="raid-sheet" aria-labelledby="raid-sheet-title">
+    <div class="sheet-heading"><h2 id="raid-sheet-title">Elegir incursión</h2><form method="dialog"><button aria-label="Cerrar lista de incursiones" autofocus>×</button></form></div>
+    <nav class="sheet-links" aria-label="Guías de incursiones">
+        <a href="terrakion.es.html">Terrakion</a>
+        <a href="virizion.es.html">Virizion</a>
+        <a href="cobalion.es.html">Cobalion</a>
+        <a href="cresselia.es.html">Cresselia</a>
+        <a href="meloetta.es.html">Meloetta</a>
+        <a href="heatran.es.html">Heatran</a>
+    </nav>
+  </dialog>
+</body>
+</html>
